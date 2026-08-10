@@ -1,0 +1,14 @@
+* text=auto eol=lf
+
+*.blade.php diff=html
+*.css diff=css
+*.html diff=html
+*.md diff=markdown
+*.php diff=php
+
+# Imported vendor colour data — a single 418 KB line; never diff it.
+database/data/*.json text eol=lf -diff
+
+/.github export-ignore
+CHANGELOG.md export-ignore
+.styleci.yml export-ignore

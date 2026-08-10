@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="798.89606"
+   height="905.06372"
+   viewBox="0 0 798.89605 905.06372"
+   sodipodi:docname="logo_without_text_official.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect17"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,23.794552,0,1 @ F,0,0,1,0,23.794552,0,1 @ F,0,0,1,0,23.794552,0,1 @ F,0,0,1,0,0,0,1"
+       radius="24"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="true"
+     inkscape:zoom="256"
+     inkscape:cx="399.12305"
+     inkscape:cy="143.82422"
+     inkscape:window-width="1920"
+     inkscape:window-height="1111"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1">
+    <inkscape:grid
+       id="grid1"
+       units="px"
+       originx="-240.55023"
+       originy="-129.99878"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="logo"
+     id="g1"
+     style="display:inline;opacity:1"
+     transform="translate(-240.55023,-129.99878)">
+    <rect
+       style="display:inline;opacity:1;fill:#f1b24a;fill-opacity:1;stroke:none;stroke-width:29.6275;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+       id="rect12"
+       width="279.9957"
+       height="111.90318"
+       x="500.00336"
+       y="629.23492"
+       ry="36.049339"
+       rx="26.908678"
+       inkscape:label="paint-brush" />
+    <g
+       id="g18"
+       inkscape:label="roof">
+      <path
+         id="path6"
+         style="display:inline;opacity:1;fill:#164a4e;fill-opacity:1;stroke:none;stroke-width:28.3465;stroke-linecap:round;stroke-linejoin:round;paint-order:markers fill stroke"
+         inkscape:label="roof"
+         d="M 639.99945 129.99878 L 639.9975 130.00073 L 240.55023 465.12378 L 240.55023 579.9812 L 639.9975 250.03198 L 1039.4467 579.98316 L 1039.4467 465.12573 L 639.99945 130.00269 L 639.99945 129.99878 z " />
+    </g>
+    <path
+       style="fill:#9dc88d;fill-opacity:1;stroke:none;stroke-width:28.3465;stroke-linecap:round;stroke-linejoin:round;paint-order:markers fill stroke"
+       d="M 285.01732,1035.0253 V 565.08395 l 113,-94.9375 v 564.93745 z"
+       id="path8"
+       inkscape:label="pilar-left" />
+    <path
+       style="fill:#9dc88d;fill-opacity:1;stroke:none;stroke-width:28.3465;stroke-linecap:round;stroke-linejoin:round;paint-order:markers fill stroke"
+       d="M 994.4662,1035.0235 V 565.08211 l -113,-94.9375 v 564.93749 z"
+       id="path9"
+       inkscape:label="pilar-left" />
+    <g
+       id="g17"
+       inkscape:label="house"
+       transform="matrix(1.0171357,0,0,0.99976813,-10.950455,0.06492269)">
+      <path
+         id="path10"
+         style="fill:#f1b24a;fill-opacity:1;stroke:none;stroke-width:28.3465;stroke-linecap:round;stroke-linejoin:round;paint-order:markers fill stroke"
+         inkscape:label="house"
+         d="M 639.98718 279.99683 L 502.34 395.97684 L 502.34 613.53901 L 639.98526 613.07015 L 639.98526 613.07601 L 777.63052 613.54487 L 777.63052 395.98271 L 639.98718 280.00464 L 639.98718 279.99683 z " />
+    </g>
+    <rect
+       style="fill:#4d774e;fill-opacity:1;stroke:none;stroke-width:30.2617;stroke-linecap:round;stroke-linejoin:round;paint-order:markers fill stroke"
+       id="rect11"
+       width="79.612007"
+       height="174.99451"
+       x="600.06848"
+       y="860.06512"
+       ry="34.502705"
+       inkscape:label="paint-handle" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#4d774e;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       d="m 473,682 a 22.267838,22.267838 130.92331 0 0 -20.62844,23.79455 v 56.71364 a 23.794552,23.794552 45 0 0 23.79455,23.79455 l 124.41463,0 a 23.794552,23.794552 45 0 1 23.79455,23.79455 V 890.5"
+       id="path16"
+       inkscape:path-effect="#path-effect17"
+       inkscape:original-d="M 473,682 H 452.37156 V 786.30274 H 624.37529 V 890.5"
+       transform="matrix(1.0113286,0,0,1.0059542,8.2545297,4.3687399)"
+       inkscape:label="paint-frame" />
+  </g>
+</svg>

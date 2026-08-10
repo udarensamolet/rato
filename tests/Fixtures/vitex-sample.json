@@ -1,0 +1,8 @@
+{"Global Collection":[
+{"code":"1","hex":"#EEE8DC","name":"Hint of Vanilla","rgb":"238,232,220","lab":"92.08,0.25,7.0","family":"White","C":6.57,"h":87.81,"brightness":3,"warm":true,"normal":false,"cold":false,"dusty":true,"exterior":false,"category":["Υπόλευκο"],"neutral":["0160","0370"],"mono":["0209","0211"],"suppl":["0596","0625"]},
+{"code":"160","hex":"#E4D3B2","name":"Desert Sand","rgb":"228,211,178","lab":"85.2,1.4,19.3","family":"Beige","C":19.4,"h":85.9,"brightness":3,"warm":true,"normal":false,"cold":false,"dusty":false,"exterior":true,"category":["Μπεζ"],"neutral":["0001"],"mono":["0370"],"suppl":[]},
+{"code":"370","hex":"#4D774E","name":"Olive Grove","rgb":"77,119,78","lab":"46.1,-25.3,20.1","family":"Green","C":32.3,"h":141.5,"brightness":1,"warm":false,"normal":true,"cold":false,"dusty":false,"exterior":false,"category":["Πράσινο"],"neutral":["0001"],"mono":[],"suppl":["0160"]},
+{"code":"209","hex":"#2E4457","name":"Deep Harbour","rgb":"46,68,87","lab":"27.4,-3.1,-14.2","family":"Blue","C":14.5,"h":257.7,"brightness":1,"warm":false,"normal":false,"cold":true,"dusty":true,"exterior":true,"category":["Μπλε"],"neutral":[],"mono":["0211"],"suppl":["0001"]},
+{"code":"211","hex":"#9A9C99","name":"Quiet Stone","rgb":"154,156,153","lab":"64.2,-1.0,1.2","family":"Gray","C":1.6,"h":129.8,"brightness":2,"warm":false,"normal":true,"cold":false,"dusty":false,"exterior":false,"category":["Γκρι"],"neutral":["0209"],"mono":[],"suppl":[]},
+{"code":"596","hex":"#B5643C","name":"Terracotta Roof","rgb":"181,100,60","lab":"52.3,29.1,35.4","family":"Orange","C":45.8,"h":50.6,"brightness":2,"warm":true,"normal":false,"cold":false,"dusty":false,"exterior":true,"category":["Πορτοκαλί"],"neutral":["0211"],"mono":["0625"],"suppl":["0001"]}
+]}

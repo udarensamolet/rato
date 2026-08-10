@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+/*
+ | PATO brand palette.
+ | Registered as Tailwind theme tokens so they are usable as ordinary
+ | utilities: bg-brand-900, text-brand-700, border-brand-300, bg-accent-500.
+ */
+@theme {
+    --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+        'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+
+    --color-brand-50: #f2f7f2;
+    --color-brand-100: #e3efe1;
+    --color-brand-300: #9dc88d;
+    --color-brand-500: #6a9a68;
+    --color-brand-700: #4d774e;
+    --color-brand-900: #164a41;
+
+    --color-accent-100: #fdf1dc;
+    --color-accent-500: #f1b24a;
+    --color-accent-700: #c98c2b;
+}
+
+/* Hide Alpine-controlled elements until Alpine boots. */
+[x-cloak] {
+    display: none !important;
+}
+
+/* Anchor targets clear the sticky header. */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+
+/* Keep keyboard focus obvious against the brand greens. */
+:focus-visible {
+    outline: 2px solid var(--color-brand-900);
+    outline-offset: 2px;
+}
