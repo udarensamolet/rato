@@ -2,6 +2,8 @@
 
 namespace App\Http\Controllers;
 
+use App\Enums\ProductCategory;
+use App\Enums\TintPalette;
 use App\Models\Color;
 use App\Models\Product;
 use App\Support\BusinessProfile;
@@ -27,6 +29,15 @@ class SeoController extends Controller
             ['loc' => route('order'), 'priority' => '0.8', 'changefreq' => 'monthly'],
             ['loc' => route('contact'), 'priority' => '0.7', 'changefreq' => 'monthly'],
         ];
+
+        // The second palette is its own indexable, self-canonical page.
+        if (Color::query()->active()->colorfull()->exists()) {
+            $urls[] = [
+                'loc' => TintPalette::Colorfull->url(),
+                'priority' => '0.8',
+                'changefreq' => 'weekly',
+            ];
+        }
 
         // Individual shades are noindex by default: they republish a
         // manufacturer catalogue and would bury five real pages under 1,300
@@ -70,6 +81,12 @@ class SeoController extends Controller
          | snippet from inbound links. Crawl, then obey the tag.
          */
         $lines = [
+            '# Search engines and AI answer engines are equally welcome: Googlebot, Bingbot,',
+            '# GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended',
+            '# and the rest are all covered by the wildcard group below.',
+            '#',
+            '# Pages that should stay out of the index carry a noindex meta tag instead. A',
+            '# Disallow here would stop a crawler ever fetching the page to read that tag.',
             'User-agent: *',
             'Allow: /',
             '',
@@ -102,9 +119,9 @@ class SeoController extends Controller
             $lines[] = '';
         }
 
-        $lines[] = $b->name().' е магазин за строителни материали в България. Основната услуга е '
-            .'тониране на бои на място по каталога Vitex Global Collection — над 1300 нюанса, '
-            .'обикновено готови до 15 минути.';
+        $lines[] = $b->name().' е магазин за строителни материали в '.($b->locality() ?? 'България').'. Основната услуга е '
+            .'тониране на бои на място по палитрите '.collect(TintPalette::cases())->map->label()->implode(' и ')
+            .', обикновено готови до 15 минути.';
         $lines[] = '';
 
         $lines[] = '## Важно за поръчките';
@@ -142,12 +159,55 @@ class SeoController extends Controller
             $lines[] = '';
         }
 
+        if ($delivery = $b->deliveryNote()) {
+            $lines[] = '## Доставка';
+            $lines[] = '';
+            $lines[] = $delivery.' Под този праг доставката се заплаща и цената се уточнява предварително. '
+                .'Поръчката може и да се вземе от магазина.';
+            $lines[] = '';
+        }
+
+        // The range, grouped the way /offers groups it. Tintability is spelled
+        // out per product: "does RATO tint X?" is exactly what gets asked.
+        $products = Product::query()->active()->ordered()->get();
+
+        $groups = collect(ProductCategory::cases())
+            ->mapWithKeys(fn (ProductCategory $category) => [
+                $category->heading() => $products->filter(fn (Product $product) => $product->isIn($category)),
+            ])
+            ->put('Други продукти', $products->reject(fn (Product $product) => $product->hasCategory()))
+            ->filter(fn ($group) => $group->isNotEmpty());
+
+        if ($groups->isNotEmpty()) {
+            $lines[] = '## Продукти';
+            $lines[] = '';
+
+            foreach ($groups as $heading => $group) {
+                $lines[] = '### '.$heading;
+                $lines[] = '';
+
+                foreach ($group as $product) {
+                    $palettes = $product->tintPalettes();
+
+                    // Linked to its own anchor, so an answer engine can cite the
+                    // product rather than the whole page.
+                    $lines[] = '- ['.$product->name.']('.route('offers').'#'.$product->slug.')'
+                        .($product->description ? ' — '.$product->description : '')
+                        .($palettes->isNotEmpty()
+                            ? ' Тонира се в: '.$palettes->map->label()->implode(', ').'.'
+                            : ' Не се тонира.');
+                }
+
+                $lines[] = '';
+            }
+        }
+
         $lines[] = '## Страници';
         $lines[] = '';
         $lines[] = '- ['.$b->name().' — начало]('.route('home').'): кратко представяне и как се поръчва.';
         $lines[] = '- [Цветове]('.route('colors').'): каталог с нюансите за тониране, с търсене по код или име.';
-        $lines[] = '- [Продукти и оферти]('.route('offers').'): бои, грундове, мазилки и лепила с ориентировъчни цени.';
-        $lines[] = '- [Поръчай]('.route('order').'): каналите за връзка и готово съобщение за поръчка.';
+        $lines[] = '- [Продукти и оферти]('.route('offers').'): бои и грундове Vitex за интериор и екстериор и в кои палитри се тонира всяка боя.';
+        $lines[] = '- [Поръчай]('.route('order').'): начините за връзка и какво да напишете в съобщението.';
         $lines[] = '- [Контакти]('.route('contact').'): телефон, адрес, работно време и карта.';
         $lines[] = '';
 

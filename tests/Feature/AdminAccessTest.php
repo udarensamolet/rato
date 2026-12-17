@@ -36,7 +36,7 @@ class AdminAccessTest extends TestCase
     public function an_admin_user_can_reach_the_dashboard(): void
     {
         $admin = User::create([
-            'name' => 'PATO администратор',
+            'name' => 'РАТО администратор',
             'email' => 'admin@pato.bg',
             'password' => Hash::make('password'),
             'is_admin' => true,
@@ -63,7 +63,7 @@ class AdminAccessTest extends TestCase
     {
         $this->assertFalse(
             app('router')->getRoutes()->hasNamedRoute('register'),
-            'PATO must not expose public user registration.'
+            'РАТО must not expose public user registration.'
         );
 
         $this->get('/register')->assertNotFound();

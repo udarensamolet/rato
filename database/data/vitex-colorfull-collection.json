@@ -1,0 +1,4876 @@
+{
+    "Colorfull Collection": [
+        {
+            "code": "CL 11",
+            "name": "Αρμονία",
+            "hex": "#F3F3E8",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 12",
+            "name": "Όνειρο",
+            "hex": "#EEF3EC",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 13",
+            "name": "Νηνεμία",
+            "hex": "#EBF0F0",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 14",
+            "name": "Όστρια",
+            "hex": "#F4F1E8",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 15",
+            "name": "Ηρεμία",
+            "hex": "#E7F1EE",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 16",
+            "name": "Αύρα",
+            "hex": "#F4EFEB",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 21",
+            "name": "Πούπουλο",
+            "hex": "#F3F2EE",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 22",
+            "name": "Πάγος",
+            "hex": "#EFF1ED",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 23",
+            "name": "Οπτασία",
+            "hex": "#EEF2EF",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 24",
+            "name": "Χαραυγή",
+            "hex": "#F4F1EC",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 25",
+            "name": "Θρόισμα",
+            "hex": "#EDF2F0",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 26",
+            "name": "Πνοή",
+            "hex": "#F3EFEE",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 31",
+            "name": "Ίανθος",
+            "hex": "#F4F4EC",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 32",
+            "name": "Αγιόκλημα",
+            "hex": "#EDF3EE",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 33",
+            "name": "Αγιάζι",
+            "hex": "#EEECED",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "CL 34",
+            "name": "Μετάξι",
+            "hex": "#F3EDEB",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 35",
+            "name": "Πέπλο",
+            "hex": "#EBF2F1",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 36",
+            "name": "Βελούδο",
+            "hex": "#F7EFE9",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "CL 41",
+            "name": "Νάρκισσος",
+            "hex": "#F5F1EE",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 42",
+            "name": "Φυσαλλίδα",
+            "hex": "#F4EAE9",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "CL 43",
+            "name": "Ραψωδία",
+            "hex": "#F1E5E5",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 44",
+            "name": "Ανατολή",
+            "hex": "#F5F0EB",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 45",
+            "name": "Όστρακο",
+            "hex": "#F8EDE7",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 46",
+            "name": "Αίγλη",
+            "hex": "#FAE9E2",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 51",
+            "name": "Κύκνος",
+            "hex": "#F5F1EE",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 52",
+            "name": "Σταγόνα",
+            "hex": "#F5EBEB",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 53",
+            "name": "Ανθός",
+            "hex": "#F7E8E9",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "CL 54",
+            "name": "Νούφαρο",
+            "hex": "#E9F2EE",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 55",
+            "name": "Μαϊστράλι",
+            "hex": "#E1F1EC",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "CL 56",
+            "name": "Γαλήνη",
+            "hex": "#D2EFEA",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "CL 61",
+            "name": "Ακρωτήρι",
+            "hex": "#E3EFEF",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 62",
+            "name": "Αγνάντι",
+            "hex": "#DFEFF0",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "CL 63",
+            "name": "Αρχιπέλαγος",
+            "hex": "#D2ECF2",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "CL 64",
+            "name": "Πρωινό",
+            "hex": "#F1F0EF",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 65",
+            "name": "Μίτος",
+            "hex": "#EDE9EC",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "CL 66",
+            "name": "Κυκλάμινο",
+            "hex": "#EAE3EA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "CL 71",
+            "name": "Φως",
+            "hex": "#F5F5ED",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 72",
+            "name": "Φεγγάρι",
+            "hex": "#F6F5E6",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 73",
+            "name": "Αστέρι",
+            "hex": "#F5F4DE",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 74",
+            "name": "Βανίλια",
+            "hex": "#F4F3EC",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 75",
+            "name": "Νεφέλη",
+            "hex": "#F4F3EA",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 76",
+            "name": "Φίλντισι",
+            "hex": "#F6F3E7",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 81",
+            "name": "Νιφάδα",
+            "hex": "#F3F1ED",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 82",
+            "name": "Μαστίχα",
+            "hex": "#E9E9E7",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 83",
+            "name": "Νύμφη",
+            "hex": "#E3E2DD",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "CL 84",
+            "name": "Ατμός",
+            "hex": "#F0F0EE",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 85",
+            "name": "Ομίχλη",
+            "hex": "#E8E7E4",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "CL 86",
+            "name": "Άθως",
+            "hex": "#E4E3E2",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "900-10 Y",
+            "name": "",
+            "hex": "#E1DFDB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "900-20 Y",
+            "name": "",
+            "hex": "#DBD9D4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "900-30 Y",
+            "name": "",
+            "hex": "#C9C7C2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "905-10 Y",
+            "name": "",
+            "hex": "#DFDEDB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "905-20 Y",
+            "name": "",
+            "hex": "#D7D6D3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "905-30 Y",
+            "name": "",
+            "hex": "#C6C4C2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "910-10 Y",
+            "name": "",
+            "hex": "#E6E6E2",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "910-20 Y",
+            "name": "",
+            "hex": "#D1D2D1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "910-50 Y",
+            "name": "",
+            "hex": "#B5B6B3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "915-10 Y",
+            "name": "",
+            "hex": "#E1E0DC",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "915-20 Y",
+            "name": "",
+            "hex": "#D4D3CF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "915-50 Y",
+            "name": "",
+            "hex": "#AFAEAA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "920-10 YR",
+            "name": "",
+            "hex": "#DFDFDB",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "920-30 YR",
+            "name": "",
+            "hex": "#C6C6C3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "920-70 YR",
+            "name": "",
+            "hex": "#989996",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "925-10 YR",
+            "name": "",
+            "hex": "#DADAD6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "925-30 YR",
+            "name": "",
+            "hex": "#BFBEBA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "925-70 YR",
+            "name": "",
+            "hex": "#908F8B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "930-10 GY",
+            "name": "",
+            "hex": "#D3D6D6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "930-30 GY",
+            "name": "",
+            "hex": "#B3B9BA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "930-70 GY",
+            "name": "",
+            "hex": "#828A8C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "935-10 GY",
+            "name": "",
+            "hex": "#DDDEDB",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "935-30 GY",
+            "name": "",
+            "hex": "#B6B8B7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "935-70 GY",
+            "name": "",
+            "hex": "#8C8E8D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "940-10 B",
+            "name": "",
+            "hex": "#CDD4D7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "940-30 B",
+            "name": "",
+            "hex": "#BDC5CB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "940-70 B",
+            "name": "",
+            "hex": "#7A8893",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "945-10 B",
+            "name": "",
+            "hex": "#D1D4D6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "945-30 B",
+            "name": "",
+            "hex": "#B3B8BE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "945-70 B",
+            "name": "",
+            "hex": "#888F97",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "950-10 RB",
+            "name": "",
+            "hex": "#D4D4D4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "950-30 RB",
+            "name": "",
+            "hex": "#B4B4B7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "950-70 RB",
+            "name": "",
+            "hex": "#909093",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "955-10 RB",
+            "name": "",
+            "hex": "#DFDDDC",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "955-30 RB",
+            "name": "",
+            "hex": "#BCB9BC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "955-70 RB",
+            "name": "",
+            "hex": "#989397",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "960-10 R",
+            "name": "",
+            "hex": "#DBD8D7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "960-30 R",
+            "name": "",
+            "hex": "#BDBAB9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "960-70 R",
+            "name": "",
+            "hex": "#9A9595",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "965-10 R",
+            "name": "",
+            "hex": "#DCDAD9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "965-30 R",
+            "name": "",
+            "hex": "#C1BEBF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "965-70 R",
+            "name": "",
+            "hex": "#959192",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "150-10 R",
+            "name": "",
+            "hex": "#ECDBDB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "150-20 R",
+            "name": "",
+            "hex": "#E3CCCF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "150-30 R",
+            "name": "",
+            "hex": "#D7BABF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "150-50 R",
+            "name": "",
+            "hex": "#CBA8AD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "150-70 R",
+            "name": "",
+            "hex": "#B78D94",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "150-90 R",
+            "name": "",
+            "hex": "#965C5E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "155-10 R",
+            "name": "",
+            "hex": "#EEDEDE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "155-20 R",
+            "name": "",
+            "hex": "#E5CED0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "155-30 R",
+            "name": "",
+            "hex": "#DABCBF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "155-50 R",
+            "name": "",
+            "hex": "#CDABB0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "155-70 R",
+            "name": "",
+            "hex": "#B98E94",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "155-90 R",
+            "name": "",
+            "hex": "#995E5F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "160-10 R",
+            "name": "",
+            "hex": "#F1DDDC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "160-20 R",
+            "name": "",
+            "hex": "#E9CDCC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "160-30 R",
+            "name": "",
+            "hex": "#DFBBBA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "160-50 R",
+            "name": "",
+            "hex": "#D4A7A8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "160-70 R",
+            "name": "",
+            "hex": "#C38F90",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "160-90 R",
+            "name": "",
+            "hex": "#A05D58",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "165-10 R",
+            "name": "",
+            "hex": "#F6DED9",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "165-20 R",
+            "name": "",
+            "hex": "#F0CCC8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "165-30 R",
+            "name": "",
+            "hex": "#E9BBB7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "165-50 R",
+            "name": "",
+            "hex": "#DDA7A3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "165-70 R",
+            "name": "",
+            "hex": "#D1938F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "165-90 R",
+            "name": "",
+            "hex": "#AF6258",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "170-10 YR",
+            "name": "",
+            "hex": "#F8DED8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "170-20 YR",
+            "name": "",
+            "hex": "#F6CBC5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "170-30 YR",
+            "name": "",
+            "hex": "#F2BBB3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "170-50 YR",
+            "name": "",
+            "hex": "#E9A8A0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "170-70 YR",
+            "name": "",
+            "hex": "#DC9188",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "170-90 YR",
+            "name": "",
+            "hex": "#AF4F3C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "175-10 YR",
+            "name": "",
+            "hex": "#F7DBD2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "175-20 YR",
+            "name": "",
+            "hex": "#F3CAC0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "175-30 YR",
+            "name": "",
+            "hex": "#ECBBAF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "175-50 YR",
+            "name": "",
+            "hex": "#E2A89C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "175-70 YR",
+            "name": "",
+            "hex": "#D49284",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "175-90 YR",
+            "name": "",
+            "hex": "#924B38",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "180-10 YR",
+            "name": "",
+            "hex": "#F6DED4",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "180-20 YR",
+            "name": "",
+            "hex": "#F0CCC0",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "180-30 YR",
+            "name": "",
+            "hex": "#E7BAAC",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "180-50 YR",
+            "name": "",
+            "hex": "#DCA696",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "180-70 YR",
+            "name": "",
+            "hex": "#CC9180",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "180-90 YR",
+            "name": "",
+            "hex": "#92543C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "185-10 YR",
+            "name": "",
+            "hex": "#F5DDD3",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "185-20 YR",
+            "name": "",
+            "hex": "#EECCBF",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "185-30 YR",
+            "name": "",
+            "hex": "#E5BBAC",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "185-50 YR",
+            "name": "",
+            "hex": "#DCAA98",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "185-70 YR",
+            "name": "",
+            "hex": "#CA927F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "185-90 YR",
+            "name": "",
+            "hex": "#8D553D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "190-10 YR",
+            "name": "",
+            "hex": "#F1DDD3",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "190-20 YR",
+            "name": "",
+            "hex": "#E5CCC0",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "190-30 YR",
+            "name": "",
+            "hex": "#DBBCAE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "190-50 YR",
+            "name": "",
+            "hex": "#CDA898",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "190-70 YR",
+            "name": "",
+            "hex": "#BB9181",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "190-90 YR",
+            "name": "",
+            "hex": "#946650",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "195-10 YR",
+            "name": "",
+            "hex": "#EADCD3",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "195-20 YR",
+            "name": "",
+            "hex": "#DDCBBF",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "195-30 YR",
+            "name": "",
+            "hex": "#D1BBAD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "195-50 YR",
+            "name": "",
+            "hex": "#C1A698",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "195-70 YR",
+            "name": "",
+            "hex": "#AC8F80",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "195-90 YR",
+            "name": "",
+            "hex": "#856550",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "200-10 YR",
+            "name": "",
+            "hex": "#E9DED4",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "200-20 YR",
+            "name": "",
+            "hex": "#DBCBC0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "200-30 YR",
+            "name": "",
+            "hex": "#CBB5A8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "200-50 YR",
+            "name": "",
+            "hex": "#BDA597",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "200-70 YR",
+            "name": "",
+            "hex": "#A99081",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "200-90 YR",
+            "name": "",
+            "hex": "#7F6450",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "205-10 YR",
+            "name": "",
+            "hex": "#E1D7D0",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "205-20 YR",
+            "name": "",
+            "hex": "#D4CAC1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "205-30 YR",
+            "name": "",
+            "hex": "#C4B7AB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "205-50 YR",
+            "name": "",
+            "hex": "#AD9E91",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "205-70 YR",
+            "name": "",
+            "hex": "#9D8E80",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "205-90 YR",
+            "name": "",
+            "hex": "#736251",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "210-10 YR",
+            "name": "",
+            "hex": "#E0DAD0",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "210-20 YR",
+            "name": "",
+            "hex": "#D5CDC3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "210-30 YR",
+            "name": "",
+            "hex": "#C2B8AB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "210-50 YR",
+            "name": "",
+            "hex": "#AEA394",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "210-70 YR",
+            "name": "",
+            "hex": "#9D9081",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "210-90 YR",
+            "name": "",
+            "hex": "#6F624F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "215-10 YR",
+            "name": "",
+            "hex": "#E6DED4",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "215-20 YR",
+            "name": "",
+            "hex": "#D8CEC1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "215-30 YR",
+            "name": "",
+            "hex": "#C8BAAB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "215-50 YR",
+            "name": "",
+            "hex": "#B6A695",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "215-70 YR",
+            "name": "",
+            "hex": "#A39380",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "215-90 YR",
+            "name": "",
+            "hex": "#776650",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "220-10 YR",
+            "name": "",
+            "hex": "#EADED1",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "220-20 YR",
+            "name": "",
+            "hex": "#DED0C0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "220-30 YR",
+            "name": "",
+            "hex": "#D1C0AD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "220-50 YR",
+            "name": "",
+            "hex": "#BFAA95",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "220-70 YR",
+            "name": "",
+            "hex": "#AB947E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "220-90 YR",
+            "name": "",
+            "hex": "#7F674E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "225-10 YR",
+            "name": "",
+            "hex": "#EBE0D2",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "225-20 YR",
+            "name": "",
+            "hex": "#E1D2C1",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "225-30 YR",
+            "name": "",
+            "hex": "#D4C2AD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "225-50 YR",
+            "name": "",
+            "hex": "#C4AD96",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "225-70 YR",
+            "name": "",
+            "hex": "#B59C82",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "225-90 YR",
+            "name": "",
+            "hex": "#8D7252",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "230-10 YR",
+            "name": "",
+            "hex": "#F0E4D4",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "230-20 YR",
+            "name": "",
+            "hex": "#E6D6C2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "230-30 YR",
+            "name": "",
+            "hex": "#DCC7AF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "230-50 YR",
+            "name": "",
+            "hex": "#CEB598",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "230-70 YR",
+            "name": "",
+            "hex": "#BFA384",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "230-90 YR",
+            "name": "",
+            "hex": "#997752",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "235-10 YR",
+            "name": "",
+            "hex": "#F3E6D9",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "235-20 YR",
+            "name": "",
+            "hex": "#EEDECC",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "235-30 YR",
+            "name": "",
+            "hex": "#E5D1BA",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "235-50 YR",
+            "name": "",
+            "hex": "#DAC0A4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "235-70 YR",
+            "name": "",
+            "hex": "#CDAE90",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "235-90 YR",
+            "name": "",
+            "hex": "#AE855C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "240-10 YR",
+            "name": "",
+            "hex": "#F2E8D9",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "240-20 YR",
+            "name": "",
+            "hex": "#EADDCB",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "240-30 YR",
+            "name": "",
+            "hex": "#E1D1BA",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "240-50 YR",
+            "name": "",
+            "hex": "#D5C0A5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "240-70 YR",
+            "name": "",
+            "hex": "#C7AF8F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "240-90 YR",
+            "name": "",
+            "hex": "#A6865D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "245-10 YR",
+            "name": "",
+            "hex": "#EFE4D3",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "245-20 YR",
+            "name": "",
+            "hex": "#ECE1CE",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "245-30 YR",
+            "name": "",
+            "hex": "#E6D5BD",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "245-50 YR",
+            "name": "",
+            "hex": "#D9C6A9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "245-70 YR",
+            "name": "",
+            "hex": "#CCB492",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "245-90 YR",
+            "name": "",
+            "hex": "#AD8C60",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "250-10 YR",
+            "name": "",
+            "hex": "#F2EADC",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "250-20 YR",
+            "name": "",
+            "hex": "#F1E3CE",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "250-30 YR",
+            "name": "",
+            "hex": "#EAD7BB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "250-50 YR",
+            "name": "",
+            "hex": "#E1C9A7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "250-70 YR",
+            "name": "",
+            "hex": "#D4B891",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "250-90 YR",
+            "name": "",
+            "hex": "#BB915E",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "255-10 YR",
+            "name": "",
+            "hex": "#F8EDDB",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "255-20 YR",
+            "name": "",
+            "hex": "#F5E5CF",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "255-30 YR",
+            "name": "",
+            "hex": "#F1D9BC",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "255-50 YR",
+            "name": "",
+            "hex": "#E9CBA7",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "255-70 YR",
+            "name": "",
+            "hex": "#E0BB91",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "255-90 YR",
+            "name": "",
+            "hex": "#CB975D",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "260-10 YR",
+            "name": "",
+            "hex": "#F5EDDA",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "260-20 YR",
+            "name": "",
+            "hex": "#F5E5CA",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "260-30 YR",
+            "name": "",
+            "hex": "#F4DEBD",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "260-50 YR",
+            "name": "",
+            "hex": "#EED1A6",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "260-70 YR",
+            "name": "",
+            "hex": "#E6C290",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "260-90 YR",
+            "name": "",
+            "hex": "#D49F5A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "265-10 YR",
+            "name": "",
+            "hex": "#F7EDD9",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "265-20 YR",
+            "name": "",
+            "hex": "#F7E6C9",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "265-30 YR",
+            "name": "",
+            "hex": "#F6E0BB",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "265-50 YR",
+            "name": "",
+            "hex": "#F2D4A3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "265-70 YR",
+            "name": "",
+            "hex": "#EBC68D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "265-90 YR",
+            "name": "",
+            "hex": "#DDA959",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "270-10 YR",
+            "name": "",
+            "hex": "#F7EED9",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "270-20 YR",
+            "name": "",
+            "hex": "#F8E7C8",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "270-30 YR",
+            "name": "",
+            "hex": "#F6E0B8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "270-50 YR",
+            "name": "",
+            "hex": "#F2D6A6",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "270-70 YR",
+            "name": "",
+            "hex": "#EDCB92",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "270-90 YR",
+            "name": "",
+            "hex": "#E3AE5B",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "275-10 YR",
+            "name": "",
+            "hex": "#F8F0D7",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "275-20 YR",
+            "name": "",
+            "hex": "#F8E9C4",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "275-30 YR",
+            "name": "",
+            "hex": "#F8E1B3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "275-50 YR",
+            "name": "",
+            "hex": "#F4D79B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "275-70 YR",
+            "name": "",
+            "hex": "#EECA85",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "275-90 YR",
+            "name": "",
+            "hex": "#E5B14D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "280-10 Y",
+            "name": "",
+            "hex": "#F8F0D3",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "280-20 Y",
+            "name": "",
+            "hex": "#F8E9BD",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "280-30 Y",
+            "name": "",
+            "hex": "#F9E4AD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "280-50 Y",
+            "name": "",
+            "hex": "#F6DA93",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "280-70 Y",
+            "name": "",
+            "hex": "#F3CF7C",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "280-90 Y",
+            "name": "",
+            "hex": "#EBB641",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "285-10 Y",
+            "name": "",
+            "hex": "#F8F0D0",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "285-20 Y",
+            "name": "",
+            "hex": "#FBEBBB",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "285-30 Y",
+            "name": "",
+            "hex": "#FBE6A8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "285-50 Y",
+            "name": "",
+            "hex": "#F8DC8E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "285-70 Y",
+            "name": "",
+            "hex": "#F6D475",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "285-90 Y",
+            "name": "",
+            "hex": "#F0BE35",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "290-10 Y",
+            "name": "",
+            "hex": "#F9F2CA",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "290-20 Y",
+            "name": "",
+            "hex": "#F9EEB6",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "290-30 Y",
+            "name": "",
+            "hex": "#FCEAA1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "290-50 Y",
+            "name": "",
+            "hex": "#FEE487",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "290-70 Y",
+            "name": "",
+            "hex": "#FCDB6B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "290-90 Y",
+            "name": "",
+            "hex": "#FACB24",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "295-10 Y",
+            "name": "",
+            "hex": "#F7F1CA",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "295-20 Y",
+            "name": "",
+            "hex": "#FBF1B1",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "295-30 Y",
+            "name": "",
+            "hex": "#FBED9C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "295-50 Y",
+            "name": "",
+            "hex": "#FEEC86",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "295-70 Y",
+            "name": "",
+            "hex": "#FEE867",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "295-90 Y",
+            "name": "",
+            "hex": "#FEDF25",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "300-10 Y",
+            "name": "",
+            "hex": "#FAF2CA",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "300-20 Y",
+            "name": "",
+            "hex": "#FDF1BC",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "300-30 Y",
+            "name": "",
+            "hex": "#FEEB9F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "300-50 Y",
+            "name": "",
+            "hex": "#FEE381",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "300-70 Y",
+            "name": "",
+            "hex": "#FEDD6D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "300-90 Y",
+            "name": "",
+            "hex": "#FECB22",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "305-10 YR",
+            "name": "",
+            "hex": "#F9F0CB",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "305-20 YR",
+            "name": "",
+            "hex": "#FCF0BD",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "305-30 YR",
+            "name": "",
+            "hex": "#FDE69E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "305-50 YR",
+            "name": "",
+            "hex": "#FEDB84",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "305-70 YR",
+            "name": "",
+            "hex": "#FED370",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "305-90 YR",
+            "name": "",
+            "hex": "#FEBA30",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "310-10 YR",
+            "name": "",
+            "hex": "#F9EFCF",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "310-20 YR",
+            "name": "",
+            "hex": "#FDEBBA",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "310-30 YR",
+            "name": "",
+            "hex": "#FEE3A1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "310-50 YR",
+            "name": "",
+            "hex": "#FED886",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "310-70 YR",
+            "name": "",
+            "hex": "#FED074",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "310-90 YR",
+            "name": "",
+            "hex": "#FEB430",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "315-10 YR",
+            "name": "",
+            "hex": "#FAEECE",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "315-20 YR",
+            "name": "",
+            "hex": "#FDE6B6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "315-30 YR",
+            "name": "",
+            "hex": "#FEDC9F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "315-50 YR",
+            "name": "",
+            "hex": "#FED287",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "315-70 YR",
+            "name": "",
+            "hex": "#FEC874",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "315-90 YR",
+            "name": "",
+            "hex": "#FEAA35",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "320-10 YR",
+            "name": "",
+            "hex": "#FCEDCF",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "320-20 YR",
+            "name": "",
+            "hex": "#FDE2B7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "320-30 YR",
+            "name": "",
+            "hex": "#FEDAA2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "320-50 YR",
+            "name": "",
+            "hex": "#FECC88",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "320-70 YR",
+            "name": "",
+            "hex": "#FEBA6A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "320-90 YR",
+            "name": "",
+            "hex": "#FE9A37",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "325-10 YR",
+            "name": "",
+            "hex": "#FBEBD0",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "325-20 YR",
+            "name": "",
+            "hex": "#FEE1BB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "325-30 YR",
+            "name": "",
+            "hex": "#FED4A3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "325-50 YR",
+            "name": "",
+            "hex": "#FEC58A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "325-70 YR",
+            "name": "",
+            "hex": "#FEB978",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "325-90 YR",
+            "name": "",
+            "hex": "#FE943F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "330-10 YR",
+            "name": "",
+            "hex": "#FBE8D1",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "330-20 YR",
+            "name": "",
+            "hex": "#FEDCBD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "330-30 YR",
+            "name": "",
+            "hex": "#FED0A5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "330-50 YR",
+            "name": "",
+            "hex": "#FEBF8B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "330-70 YR",
+            "name": "",
+            "hex": "#FEB47B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "330-90 YR",
+            "name": "",
+            "hex": "#FC8C42",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "335-10 YR",
+            "name": "",
+            "hex": "#FDE6CF",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "335-20 YR",
+            "name": "",
+            "hex": "#FEDABC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "335-30 YR",
+            "name": "",
+            "hex": "#FECDA6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "335-50 YR",
+            "name": "",
+            "hex": "#FEBB8D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "335-70 YR",
+            "name": "",
+            "hex": "#FEB07C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "335-90 YR",
+            "name": "",
+            "hex": "#FC8643",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "340-10 YR",
+            "name": "",
+            "hex": "#FDE4D0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "340-20 YR",
+            "name": "",
+            "hex": "#FED8BD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "340-30 YR",
+            "name": "",
+            "hex": "#FEC9A7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "340-50 YR",
+            "name": "",
+            "hex": "#FEB991",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "340-70 YR",
+            "name": "",
+            "hex": "#FEAA7E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "340-90 YR",
+            "name": "",
+            "hex": "#FA8046",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "345-10 YR",
+            "name": "",
+            "hex": "#FDE2D2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "345-20 YR",
+            "name": "",
+            "hex": "#FED4C0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "345-30 YR",
+            "name": "",
+            "hex": "#FEC4AA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "345-50 YR",
+            "name": "",
+            "hex": "#FEAE8F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "345-70 YR",
+            "name": "",
+            "hex": "#FEA280",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "345-90 YR",
+            "name": "",
+            "hex": "#F87649",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "350-10 YR",
+            "name": "",
+            "hex": "#FEE0D5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "350-20 YR",
+            "name": "",
+            "hex": "#FED0C1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "350-30 YR",
+            "name": "",
+            "hex": "#FEBFAB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "350-50 YR",
+            "name": "",
+            "hex": "#FEAA93",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "350-70 YR",
+            "name": "",
+            "hex": "#FD9980",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "350-90 YR",
+            "name": "",
+            "hex": "#F46E48",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "355-10 YR",
+            "name": "",
+            "hex": "#FEDDD6",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "355-20 YR",
+            "name": "",
+            "hex": "#FECDC3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "355-30 YR",
+            "name": "",
+            "hex": "#FEBBAE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "355-50 YR",
+            "name": "",
+            "hex": "#FEA99B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "355-70 YR",
+            "name": "",
+            "hex": "#FA9180",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "355-90 YR",
+            "name": "",
+            "hex": "#F0664A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "360-10 YR",
+            "name": "",
+            "hex": "#FDD9D2",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "360-20 YR",
+            "name": "",
+            "hex": "#FECBC3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "360-30 YR",
+            "name": "",
+            "hex": "#FEB8AF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "360-50 YR",
+            "name": "",
+            "hex": "#FAA196",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "360-70 YR",
+            "name": "",
+            "hex": "#F28D80",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "360-90 YR",
+            "name": "",
+            "hex": "#E3644E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "365-10 R",
+            "name": "",
+            "hex": "#FBD9D6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "365-20 R",
+            "name": "",
+            "hex": "#FEC7C4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "365-30 R",
+            "name": "",
+            "hex": "#FCB3B0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "365-50 R",
+            "name": "",
+            "hex": "#F8A09C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "365-70 R",
+            "name": "",
+            "hex": "#EE8682",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "365-90 R",
+            "name": "",
+            "hex": "#E05A4E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "370-10 R",
+            "name": "",
+            "hex": "#FAD5D5",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "370-20 R",
+            "name": "",
+            "hex": "#FBC1C4",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "370-30 R",
+            "name": "",
+            "hex": "#F9ACB0",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "370-50 R",
+            "name": "",
+            "hex": "#F3979C",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "370-70 R",
+            "name": "",
+            "hex": "#EA7D82",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "370-90 R",
+            "name": "",
+            "hex": "#D8514D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "375-10 R",
+            "name": "",
+            "hex": "#FBD4D8",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "375-20 R",
+            "name": "",
+            "hex": "#FBBFC5",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "375-30 R",
+            "name": "",
+            "hex": "#FBACB4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "375-50 R",
+            "name": "",
+            "hex": "#F8969F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "375-70 R",
+            "name": "",
+            "hex": "#F2818B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "375-90 R",
+            "name": "",
+            "hex": "#E35053",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "380-10 R",
+            "name": "",
+            "hex": "#F9D2D7",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "380-20 R",
+            "name": "",
+            "hex": "#F9BCC5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "380-30 R",
+            "name": "",
+            "hex": "#F8A6B2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "380-50 R",
+            "name": "",
+            "hex": "#F4919E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "380-70 R",
+            "name": "",
+            "hex": "#EC7986",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "380-90 R",
+            "name": "",
+            "hex": "#E0494E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "385-10 R",
+            "name": "",
+            "hex": "#FACFDA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "385-20 R",
+            "name": "",
+            "hex": "#F9B9C9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "385-30 R",
+            "name": "",
+            "hex": "#F6A2B7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "385-50 R",
+            "name": "",
+            "hex": "#F28BA1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "385-70 R",
+            "name": "",
+            "hex": "#EB7288",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "385-90 R",
+            "name": "",
+            "hex": "#DE4754",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "390-10 R",
+            "name": "",
+            "hex": "#F5CED9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "390-20 R",
+            "name": "",
+            "hex": "#F6B7C9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "390-30 R",
+            "name": "",
+            "hex": "#F2A0B7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "390-50 R",
+            "name": "",
+            "hex": "#EB8AA3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "390-70 R",
+            "name": "",
+            "hex": "#E2728C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "390-90 R",
+            "name": "",
+            "hex": "#D24154",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "395-10 RB",
+            "name": "",
+            "hex": "#F0D0DC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "395-20 RB",
+            "name": "",
+            "hex": "#ECB9CD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "395-30 RB",
+            "name": "",
+            "hex": "#E7A2BC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "395-50 RB",
+            "name": "",
+            "hex": "#DE8BA8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "395-70 RB",
+            "name": "",
+            "hex": "#D37292",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "395-90 RB",
+            "name": "",
+            "hex": "#C14059",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "400-10 RB",
+            "name": "",
+            "hex": "#EBD1DE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "400-20 RB",
+            "name": "",
+            "hex": "#E6BAD1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "400-30 RB",
+            "name": "",
+            "hex": "#DDA4C1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "400-50 RB",
+            "name": "",
+            "hex": "#D38CAE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "400-70 RB",
+            "name": "",
+            "hex": "#C9799D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "400-90 RB",
+            "name": "",
+            "hex": "#B24665",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "405-10 RB",
+            "name": "",
+            "hex": "#E7D3E2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "405-20 RB",
+            "name": "",
+            "hex": "#E0BED5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "405-30 RB",
+            "name": "",
+            "hex": "#D6A7C7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "405-50 RB",
+            "name": "",
+            "hex": "#CA8FB5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "405-70 RB",
+            "name": "",
+            "hex": "#BD759F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "405-90 RB",
+            "name": "",
+            "hex": "#AA436D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "410-10 RB",
+            "name": "",
+            "hex": "#E3D4E5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "410-20 RB",
+            "name": "",
+            "hex": "#DAC3DD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "410-30 RB",
+            "name": "",
+            "hex": "#CDACCF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "410-50 RB",
+            "name": "",
+            "hex": "#C394C0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "410-70 RB",
+            "name": "",
+            "hex": "#B278AC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "410-90 RB",
+            "name": "",
+            "hex": "#9E477B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "415-10 RB",
+            "name": "",
+            "hex": "#DFD6E6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "415-20 RB",
+            "name": "",
+            "hex": "#D2C2DC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "415-30 RB",
+            "name": "",
+            "hex": "#C1ADD0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "415-50 RB",
+            "name": "",
+            "hex": "#B198C3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "415-70 RB",
+            "name": "",
+            "hex": "#9B7EAE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "415-90 RB",
+            "name": "",
+            "hex": "#754B7A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "420-10 RB",
+            "name": "",
+            "hex": "#D7D1E8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "420-20 RB",
+            "name": "",
+            "hex": "#C5BBE1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "420-30 RB",
+            "name": "",
+            "hex": "#AEA1D4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "420-50 RB",
+            "name": "",
+            "hex": "#998BC9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "420-70 RB",
+            "name": "",
+            "hex": "#7B6CB3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "420-90 RB",
+            "name": "",
+            "hex": "#564581",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "425-10 RB",
+            "name": "",
+            "hex": "#D0CDE7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "425-20 RB",
+            "name": "",
+            "hex": "#B9B7DF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "425-30 RB",
+            "name": "",
+            "hex": "#A2A1D5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "425-50 RB",
+            "name": "",
+            "hex": "#8885C4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "425-70 RB",
+            "name": "",
+            "hex": "#7672B6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "425-90 RB",
+            "name": "",
+            "hex": "#504789",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "430-10 RB",
+            "name": "",
+            "hex": "#CCD2EA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "430-20 RB",
+            "name": "",
+            "hex": "#B5BCE3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "430-30 RB",
+            "name": "",
+            "hex": "#9BA5D7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "430-50 RB",
+            "name": "",
+            "hex": "#848ECB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "430-70 RB",
+            "name": "",
+            "hex": "#6C75B9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "430-90 RB",
+            "name": "",
+            "hex": "#45488A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "435-10 RB",
+            "name": "",
+            "hex": "#C7CFE6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "435-20 RB",
+            "name": "",
+            "hex": "#B4BFE1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "435-30 RB",
+            "name": "",
+            "hex": "#9EABD6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "435-50 RB",
+            "name": "",
+            "hex": "#8391C7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "435-70 RB",
+            "name": "",
+            "hex": "#6E7CB8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "435-90 RB",
+            "name": "",
+            "hex": "#484B86",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "440-10 RB",
+            "name": "",
+            "hex": "#D0D9E8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "440-20 RB",
+            "name": "",
+            "hex": "#B8C6E0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "440-30 RB",
+            "name": "",
+            "hex": "#A1B2D5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "440-50 RB",
+            "name": "",
+            "hex": "#889DC7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "440-70 RB",
+            "name": "",
+            "hex": "#6F84B4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "440-90 RB",
+            "name": "",
+            "hex": "#485381",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "445-10 RB",
+            "name": "",
+            "hex": "#C9D9E9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "445-20 RB",
+            "name": "",
+            "hex": "#B0C6E0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "445-30 RB",
+            "name": "",
+            "hex": "#98B5D8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "445-50 RB",
+            "name": "",
+            "hex": "#80A1CB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "445-70 RB",
+            "name": "",
+            "hex": "#618ABA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "445-90 RB",
+            "name": "",
+            "hex": "#3B5787",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "450-10 B",
+            "name": "",
+            "hex": "#C4D9E9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "450-20 B",
+            "name": "",
+            "hex": "#A8C8E2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "450-30 B",
+            "name": "",
+            "hex": "#8DB5D9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "450-50 B",
+            "name": "",
+            "hex": "#72A0CC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "450-70 B",
+            "name": "",
+            "hex": "#5D8EBF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "450-90 B",
+            "name": "",
+            "hex": "#375B8D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "455-10 B",
+            "name": "",
+            "hex": "#B9D8ED",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "455-20 B",
+            "name": "",
+            "hex": "#9DC7E7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "455-30 B",
+            "name": "",
+            "hex": "#80B4E0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "455-50 B",
+            "name": "",
+            "hex": "#66A1D7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "455-70 B",
+            "name": "",
+            "hex": "#4E89C8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "455-90 B",
+            "name": "",
+            "hex": "#2F589D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "460-10 B",
+            "name": "",
+            "hex": "#BDDCED",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "460-20 B",
+            "name": "",
+            "hex": "#98C8E7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "460-30 B",
+            "name": "",
+            "hex": "#7DB7E3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "460-50 B",
+            "name": "",
+            "hex": "#62A4D9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "460-70 B",
+            "name": "",
+            "hex": "#478DCB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "460-90 B",
+            "name": "",
+            "hex": "#2B599D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "465-10 B",
+            "name": "",
+            "hex": "#BCDCEC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "465-20 B",
+            "name": "",
+            "hex": "#9ECCE7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "465-30 B",
+            "name": "",
+            "hex": "#7EBADE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "465-50 B",
+            "name": "",
+            "hex": "#5FA6D2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "465-70 B",
+            "name": "",
+            "hex": "#438FC3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "465-90 B",
+            "name": "",
+            "hex": "#215E95",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "470-10 B",
+            "name": "",
+            "hex": "#BADFEE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "470-20 B",
+            "name": "",
+            "hex": "#94CDE8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "470-30 B",
+            "name": "",
+            "hex": "#73BCE0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "470-50 B",
+            "name": "",
+            "hex": "#55ABD8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "470-70 B",
+            "name": "",
+            "hex": "#3696C9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "470-90 B",
+            "name": "",
+            "hex": "#03639D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "475-10 B",
+            "name": "",
+            "hex": "#B7E0EE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "475-20 B",
+            "name": "",
+            "hex": "#91D1EB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "475-30 B",
+            "name": "",
+            "hex": "#6BC0E6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "475-50 B",
+            "name": "",
+            "hex": "#46B0E0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "475-70 B",
+            "name": "",
+            "hex": "#0099D2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "475-90 B",
+            "name": "",
+            "hex": "#0068A9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "480-10 B",
+            "name": "",
+            "hex": "#B3DFEC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "480-20 B",
+            "name": "",
+            "hex": "#90D1E9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "480-30 B",
+            "name": "",
+            "hex": "#70C3E4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "480-50 B",
+            "name": "",
+            "hex": "#36AAD6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "480-70 B",
+            "name": "",
+            "hex": "#009ACB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "480-90 B",
+            "name": "",
+            "hex": "#006DA3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "485-10 B",
+            "name": "",
+            "hex": "#B4DFED",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "485-20 B",
+            "name": "",
+            "hex": "#8ED0EA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "485-30 B",
+            "name": "",
+            "hex": "#6BC0E4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "485-50 B",
+            "name": "",
+            "hex": "#46B1DC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "485-70 B",
+            "name": "",
+            "hex": "#009BCF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "485-90 B",
+            "name": "",
+            "hex": "#006BA5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "490-10 BG",
+            "name": "",
+            "hex": "#BDE2EC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "490-20 BG",
+            "name": "",
+            "hex": "#8FD1E6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "490-30 BG",
+            "name": "",
+            "hex": "#6AC2DF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "490-50 BG",
+            "name": "",
+            "hex": "#46B4D7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "490-70 BG",
+            "name": "",
+            "hex": "#00A0C8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "490-90 BG",
+            "name": "",
+            "hex": "#00709B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "495-10 BG",
+            "name": "",
+            "hex": "#B8E4EA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "495-20 BG",
+            "name": "",
+            "hex": "#91D6E3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "495-30 BG",
+            "name": "",
+            "hex": "#6DC7D9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "495-50 BG",
+            "name": "",
+            "hex": "#46B9CF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "495-70 BG",
+            "name": "",
+            "hex": "#00A5BD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "495-90 BG",
+            "name": "",
+            "hex": "#00788E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "500-10 BG",
+            "name": "",
+            "hex": "#B7E6EA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "500-20 BG",
+            "name": "",
+            "hex": "#93D8E2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "500-30 BG",
+            "name": "",
+            "hex": "#6DCAD7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "500-50 BG",
+            "name": "",
+            "hex": "#44BAC9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "500-70 BG",
+            "name": "",
+            "hex": "#04AABB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "500-90 BG",
+            "name": "",
+            "hex": "#007F8D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "505-10 BG",
+            "name": "",
+            "hex": "#B9E7E6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "505-20 BG",
+            "name": "",
+            "hex": "#98DDDF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "505-30 BG",
+            "name": "",
+            "hex": "#74CFD2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "505-50 BG",
+            "name": "",
+            "hex": "#4AC1C4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "505-70 BG",
+            "name": "",
+            "hex": "#00ADB0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "505-90 BG",
+            "name": "",
+            "hex": "#008282",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "510-10 BG",
+            "name": "",
+            "hex": "#B5E9E4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "510-20 BG",
+            "name": "",
+            "hex": "#8FDBD7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "510-30 BG",
+            "name": "",
+            "hex": "#71D2CD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "510-50 BG",
+            "name": "",
+            "hex": "#3EC2BB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "510-70 BG",
+            "name": "",
+            "hex": "#00B2A9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "510-90 BG",
+            "name": "",
+            "hex": "#00857A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "515-10 G",
+            "name": "",
+            "hex": "#C1EBE1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "515-20 G",
+            "name": "",
+            "hex": "#A2E1D2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "515-30 G",
+            "name": "",
+            "hex": "#84D7C4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "515-50 G",
+            "name": "",
+            "hex": "#65CBB4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "515-70 G",
+            "name": "",
+            "hex": "#3CBA9D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "515-90 G",
+            "name": "",
+            "hex": "#00906A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "520-10 G",
+            "name": "",
+            "hex": "#C4ECDD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "520-20 G",
+            "name": "",
+            "hex": "#AAE2CE",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "520-30 G",
+            "name": "",
+            "hex": "#8CD8BD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "520-50 G",
+            "name": "",
+            "hex": "#70CCAB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "520-70 G",
+            "name": "",
+            "hex": "#49BA93",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "520-90 G",
+            "name": "",
+            "hex": "#00915F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "525-10 G",
+            "name": "",
+            "hex": "#CDECD7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "525-20 G",
+            "name": "",
+            "hex": "#B9E7C9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "525-30 G",
+            "name": "",
+            "hex": "#9CDBB4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "525-50 G",
+            "name": "",
+            "hex": "#81CF9E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "525-70 G",
+            "name": "",
+            "hex": "#69C28C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "525-90 G",
+            "name": "",
+            "hex": "#219D57",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "530-10 GY",
+            "name": "",
+            "hex": "#DCF0D4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "530-20 GY",
+            "name": "",
+            "hex": "#C8E9C1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "530-30 GY",
+            "name": "",
+            "hex": "#B5E0AD",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "530-50 GY",
+            "name": "",
+            "hex": "#9DD596",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "530-70 GY",
+            "name": "",
+            "hex": "#82C77D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "530-90 GY",
+            "name": "",
+            "hex": "#49A84A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "535-10 GY",
+            "name": "",
+            "hex": "#E4F2D2",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "535-20 GY",
+            "name": "",
+            "hex": "#D5ECBD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "535-30 GY",
+            "name": "",
+            "hex": "#C4E4A7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "535-50 GY",
+            "name": "",
+            "hex": "#B0DA8F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "535-70 GY",
+            "name": "",
+            "hex": "#97D077",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "535-90 GY",
+            "name": "",
+            "hex": "#65B445",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "540-10 GY",
+            "name": "",
+            "hex": "#F2F4D3",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "540-20 GY",
+            "name": "",
+            "hex": "#E9F0B8",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "540-30 GY",
+            "name": "",
+            "hex": "#E1E9A0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "540-50 GY",
+            "name": "",
+            "hex": "#D6E48A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "540-70 GY",
+            "name": "",
+            "hex": "#C4DA6E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "540-90 GY",
+            "name": "",
+            "hex": "#A5CA35",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "545-10 GY",
+            "name": "",
+            "hex": "#F5F2C0",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "545-20 GY",
+            "name": "",
+            "hex": "#F2F1BA",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "545-30 GY",
+            "name": "",
+            "hex": "#ECEDA1",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "545-50 GY",
+            "name": "",
+            "hex": "#E3E789",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "545-70 GY",
+            "name": "",
+            "hex": "#D7E06E",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "545-90 GY",
+            "name": "",
+            "hex": "#BED236",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 110",
+            "name": "Ηλιαχτίδα",
+            "hex": "#FBDC67",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 160",
+            "name": "Γύρη",
+            "hex": "#DEB564",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 130",
+            "name": "Σαβάνα",
+            "hex": "#E29C30",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 140",
+            "name": "Κεχριμπάρι",
+            "hex": "#FCA71E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 205",
+            "name": "Δάδα",
+            "hex": "#DF7530",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 700",
+            "name": "Υδρόγειος",
+            "hex": "#00A1B5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 180",
+            "name": "Κερήθρα",
+            "hex": "#C69139",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 510",
+            "name": "Καλντέρα",
+            "hex": "#A8453B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 520",
+            "name": "Νέκταρ",
+            "hex": "#8A3F39",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 500",
+            "name": "Σαφάρι",
+            "hex": "#C57B57",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 505",
+            "name": "Μπαχάρι",
+            "hex": "#A85944",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 515",
+            "name": "Υδρία",
+            "hex": "#8E4836",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 210",
+            "name": "Λωτός",
+            "hex": "#EB703B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 240",
+            "name": "Οριένταλ",
+            "hex": "#D04F37",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 330",
+            "name": "Πάθος",
+            "hex": "#BE3135",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 230",
+            "name": "Έμπνευση",
+            "hex": "#E65C36",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 320",
+            "name": "Λάβα",
+            "hex": "#C33437",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 360",
+            "name": "Οίνος",
+            "hex": "#BD3545",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 050",
+            "name": "Ανάμνηση",
+            "hex": "#CB8881",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 055",
+            "name": "Βατόμουρο",
+            "hex": "#935A5F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 080",
+            "name": "Βαλσάμικο",
+            "hex": "#644447",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 070",
+            "name": "Δέλεαρ",
+            "hex": "#996F6F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 075",
+            "name": "Αγριομύρτιλο",
+            "hex": "#755256",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 060",
+            "name": "Βυσσινόκηπος",
+            "hex": "#5F444F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 300",
+            "name": "Σαγήνη",
+            "hex": "#CB5876",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 430",
+            "name": "Μυστικό",
+            "hex": "#96394E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 460",
+            "name": "Μύθος",
+            "hex": "#9A3841",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 400",
+            "name": "Χρησμός",
+            "hex": "#948591",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 405",
+            "name": "Αίνιγμα",
+            "hex": "#7D5270",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 470",
+            "name": "Πασχαλιά",
+            "hex": "#633F66",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 710",
+            "name": "Μελτέμι",
+            "hex": "#0082C0",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 730",
+            "name": "Μαίανδρος",
+            "hex": "#3364AD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 770",
+            "name": "Ωκεανός",
+            "hex": "#30497B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 740",
+            "name": "Αστερόλιθος",
+            "hex": "#6E7F99",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 630",
+            "name": "Γαλαξίας",
+            "hex": "#3C4482",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 780",
+            "name": "Βυθός",
+            "hex": "#353A63",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 650",
+            "name": "Σέλας",
+            "hex": "#7194AD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 655",
+            "name": "Μεσόγειος",
+            "hex": "#53728C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 660",
+            "name": "Θύελλα",
+            "hex": "#355673",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 860",
+            "name": "Ψιχάλα",
+            "hex": "#7FAAAA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 865",
+            "name": "Μυρσίνη",
+            "hex": "#598483",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 870",
+            "name": "Δάφνη",
+            "hex": "#324843",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 800",
+            "name": "Ξωτικό",
+            "hex": "#BBAD2F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 830",
+            "name": "Βασιλικός",
+            "hex": "#5B7C54",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 840",
+            "name": "Αλόη",
+            "hex": "#1E574C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 805",
+            "name": "Ελιά",
+            "hex": "#948F4F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 820",
+            "name": "Θυμάρι",
+            "hex": "#74775F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 850",
+            "name": "Λιβάδι",
+            "hex": "#325140",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 535",
+            "name": "Αντίκα",
+            "hex": "#87776A",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 530",
+            "name": "Πλίνθος",
+            "hex": "#8D7A5F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 580",
+            "name": "Ξερολιθιά",
+            "hex": "#554D42",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 540",
+            "name": "Σοκολά",
+            "hex": "#815D4B",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 550",
+            "name": "Πηλός",
+            "hex": "#644E44",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 570",
+            "name": "Μούστος",
+            "hex": "#5C3F40",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 900",
+            "name": "Χαλίκι",
+            "hex": "#86989C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 940",
+            "name": "Βότσαλο",
+            "hex": "#696E75",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 980",
+            "name": "Μυστήριο",
+            "hex": "#3D4043",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 930",
+            "name": "Γρίφος",
+            "hex": "#737B7E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 920",
+            "name": "Ουτοπία",
+            "hex": "#485C65",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "NC 990",
+            "name": "Νύχτα",
+            "hex": "#3A3A3C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1445",
+            "name": "Ροδοπέταλο",
+            "hex": "#F5DECB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1435",
+            "name": "Σωμόν Pal",
+            "hex": "#F7DEC2",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1395",
+            "name": "Σωμόν",
+            "hex": "#F9C7AC",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1350",
+            "name": "Ζαχαρί",
+            "hex": "#F7F3E0",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "1405",
+            "name": "Μανόλια",
+            "hex": "#F7E9CE",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "1355",
+            "name": "Κοράλλι",
+            "hex": "#F6DBB3",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1345",
+            "name": "Ορίζοντας",
+            "hex": "#D6ECEE",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "1110",
+            "name": "Ιόνιο",
+            "hex": "#BBE1E9",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1170",
+            "name": "Αιγαίο",
+            "hex": "#9ED5EC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1420",
+            "name": "Κρέμα",
+            "hex": "#F6F3DB",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "1410",
+            "name": "Σαχάρα",
+            "hex": "#F7DEAD",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1330",
+            "name": "Άμμος",
+            "hex": "#F5DAAB",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1455",
+            "name": "Ρυάκι",
+            "hex": "#E6F0E6",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "1060",
+            "name": "Φυστικί",
+            "hex": "#DBEFCC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1175",
+            "name": "Βεραμάν",
+            "hex": "#BFE6C4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1020",
+            "name": "Πορσελάνη",
+            "hex": "#F5ECD7",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "1415",
+            "name": "Έρημος",
+            "hex": "#F2D89E",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1240",
+            "name": "Μουσταρδί",
+            "hex": "#EECC8E",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1335",
+            "name": "Κουφέτο",
+            "hex": "#F4E0DD",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1160",
+            "name": "Ροζ",
+            "hex": "#ECD2D0",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1460",
+            "name": "Μέντα",
+            "hex": "#D2ECDC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1440",
+            "name": "Ορχιδέα",
+            "hex": "#F6E7D9",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "1430",
+            "name": "Ορτανσία",
+            "hex": "#F5E3CB",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1370",
+            "name": "Πάπυρος",
+            "hex": "#E9D6B7",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1425",
+            "name": "Μπανάνα",
+            "hex": "#F2EBC9",
+            "cool": true,
+            "hd": true
+        },
+        {
+            "code": "1155",
+            "name": "Κίτρο",
+            "hex": "#F7ECB2",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "1080",
+            "name": "Λεμονί",
+            "hex": "#F2ED9F",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1465",
+            "name": "Μπεζ",
+            "hex": "#EADDC0",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1210",
+            "name": "Καλάμι",
+            "hex": "#E2D1B2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1470",
+            "name": "Μανιτάρι",
+            "hex": "#D0BB9D",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1165",
+            "name": "Ατσάλι",
+            "hex": "#C8C9C6",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "215",
+            "name": "Τσιμέντο",
+            "hex": "#B3B1A7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1215",
+            "name": "Ανθρακί",
+            "hex": "#8B8E84",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1450",
+            "name": "Ουρανός",
+            "hex": "#E2E8E2",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "1075",
+            "name": "Σύννεφο",
+            "hex": "#D7D5CB",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "1380",
+            "name": "Όνυχας",
+            "hex": "#E5E2CD",
+            "cool": false,
+            "hd": true
+        },
+        {
+            "code": "KP 101",
+            "name": "Αστεράκι",
+            "hex": "#F8F3D2",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "KP 119",
+            "name": "Μελισσάκι",
+            "hex": "#FEE563",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 205",
+            "name": "Αρκούδος",
+            "hex": "#FCB551",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 111",
+            "name": "Ηλιόφως",
+            "hex": "#FAF0B5",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "KP 123",
+            "name": "Λιονταράκι",
+            "hex": "#FAD28C",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 207",
+            "name": "Πεταλουδίτσα",
+            "hex": "#FA9149",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 301",
+            "name": "Ονειροπαγίδα",
+            "hex": "#FDE6DD",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "KP 309",
+            "name": "Τσιχλόφουσκα",
+            "hex": "#E97185",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 307",
+            "name": "Πλαστελίνη",
+            "hex": "#DA7A98",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 460",
+            "name": "Κουρσάρος",
+            "hex": "#983C46",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 256",
+            "name": "Καλοκαιράκι",
+            "hex": "#F99180",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 903",
+            "name": "Ιππότης",
+            "hex": "#A9B0BD",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 305",
+            "name": "Συννεφάκι",
+            "hex": "#FAC8D4",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 605",
+            "name": "Πριγκήπισσα",
+            "hex": "#CBA5CC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 667",
+            "name": "Πεφταστέρι",
+            "hex": "#6377BA",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 602",
+            "name": "Πυγολαμπίδα",
+            "hex": "#D1C7E7",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 608",
+            "name": "Νεραϊδούλα",
+            "hex": "#9384C2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 619",
+            "name": "Εξερεύνηση",
+            "hex": "#424A81",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 701",
+            "name": "Φεγγαράκι",
+            "hex": "#D6ECEF",
+            "cool": true,
+            "hd": false
+        },
+        {
+            "code": "KP 803",
+            "name": "Γοργόνα",
+            "hex": "#69C9D5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 785",
+            "name": "Ψιχάλισμα",
+            "hex": "#52A3C2",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 683",
+            "name": "Σεληνόφωτο",
+            "hex": "#B6CAE8",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 705",
+            "name": "Βαρκούλα",
+            "hex": "#5FBBE3",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 708",
+            "name": "Λιμνούπολη",
+            "hex": "#1884BF",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 811",
+            "name": "Εξοχή",
+            "hex": "#CAE6C5",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 791",
+            "name": "Τρυζόνι",
+            "hex": "#8FCBBC",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 795",
+            "name": "Διάστημα",
+            "hex": "#1F8A90",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 893",
+            "name": "Ζουζούνι",
+            "hex": "#BACF32",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 885",
+            "name": "Βατραχάκι",
+            "hex": "#55AC43",
+            "cool": false,
+            "hd": false
+        },
+        {
+            "code": "KP 827",
+            "name": "Χελωνάκι",
+            "hex": "#25755A",
+            "cool": false,
+            "hd": false
+        }
+    ]
+}

@@ -151,8 +151,10 @@ class VitexCatalogTest extends TestCase
     }
 
     #[Test]
-    public function curated_pato_shades_render_above_the_imported_deck(): void
+    public function the_catalogue_lists_the_imported_deck_only(): void
     {
+        // House shades keep their detail pages but are no longer listed: the
+        // curated block was removed from /colors on 2026-09-18.
         Color::create([
             'name' => 'Чисто бяло',
             'slug' => 'chisto-byalo',
@@ -162,12 +164,23 @@ class VitexCatalogTest extends TestCase
         ]);
         $this->vitex(['name' => 'Imported Shade']);
 
-        $content = $this->get('/colors')->assertOk()->getContent();
+        $this->get('/colors')
+            ->assertOk()
+            ->assertSee('Imported Shade')
+            ->assertDontSee('Чисто бяло');
+    }
 
-        $this->assertLessThan(
-            strpos($content, 'Imported Shade'),
-            strpos($content, 'Чисто бяло')
-        );
+    #[Test]
+    public function colors_created_without_a_collection_default_to_pato(): void
+    {
+        $color = Color::create([
+            'name' => 'Без колекция',
+            'slug' => 'bez-kolektsiya',
+            'hex_code' => '#9DC88D',
+            'is_active' => true,
+        ]);
+
+        $this->assertSame(ColorCollection::Pato, $color->fresh()->collection);
     }
 
     #[Test]
@@ -200,7 +213,7 @@ class VitexCatalogTest extends TestCase
         $response = $this->get('/colors')->assertOk();
 
         $response->assertSee('<link rel="canonical" href="'.route('colors').'">', escape: false);
-        $response->assertDontSee('name="robots"', escape: false);
+        $response->assertDontSee('noindex', escape: false);
     }
 
     #[Test]
@@ -211,7 +224,7 @@ class VitexCatalogTest extends TestCase
         $this->get('/colors?page=2')
             ->assertOk()
             ->assertSee('<link rel="canonical" href="'.route('colors', ['page' => 2]).'">', escape: false)
-            ->assertDontSee('name="robots"', escape: false);
+            ->assertDontSee('noindex', escape: false);
     }
 
     #[Test]
@@ -236,7 +249,9 @@ class VitexCatalogTest extends TestCase
             ->assertSee('Turning Leaf')
             ->assertSee('код 0741')
             ->assertSee('Vitex 0741 — Turning Leaf')
-            ->assertSee(route('order', ['color' => '0741']), escape: false);
+            // Links carry the slug now, so one format covers both palettes;
+            // ?color= stays supported for links already shared in chats.
+            ->assertSee(route('order', ['shade' => 'vitex-0741-turning-leaf']), escape: false);
     }
 
     #[Test]

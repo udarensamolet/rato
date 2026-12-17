@@ -75,7 +75,7 @@ class BrandLogoTest extends TestCase
     {
         $this->get('/')
             ->assertOk()
-            ->assertSee('PATO')
+            ->assertSee('РАТО')
             ->assertSee('>PA</span>', escape: false)
             ->assertDontSee('logo.svg');
     }
@@ -90,7 +90,7 @@ class BrandLogoTest extends TestCase
         $content = $this->get('/')->assertOk()->getContent();
 
         $this->assertStringContainsString('logo-mark.svg?v=', $content);
-        $this->assertStringContainsString('<span>PATO</span>', $content);
+        $this->assertStringContainsString('<span>РАТО</span>', $content);
         $this->assertStringNotContainsString('>PA</span>', $content);
     }
 

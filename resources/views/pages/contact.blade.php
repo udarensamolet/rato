@@ -4,13 +4,15 @@
     $email = $business->email();
     $address = $business->addressLine();
     $workingHours = $business->formattedHours();
+    $deliveryNote = $business->deliveryNote();
     $mapsUrl = $business->googleBusinessUrl();
     $mapsEmbedUrl = $business->mapsEmbedUrl();
 @endphp
 
 <x-layouts.public
-    title="Контакти"
-    description="Телефон, имейл, адрес и работно време на PATO. Пишете ни в удобния за вас канал."
+    :title="'Контакти'.($address ? ' — '.$address : '')"
+    :description="$business->name().($address ? ': '.$address.'.' : '.').($phone ? ' Телефон '.$phone.'.' : '').' Работно време, доставка и как да стигнете до магазина.'"
+    page-type="ContactPage"
     :schemas="$schemas ?? []">
 
     <section class="border-b border-brand-100 bg-brand-50">
@@ -32,7 +34,7 @@
                             <div>
                                 <dt class="text-sm font-medium text-brand-900/60">Телефон</dt>
                                 <dd class="mt-1">
-                                    <a href="tel:{{ preg_replace('/\s+/', '', $phone) }}"
+                                    <a href="tel:{{ $business->phoneForLinks() }}"
                                        class="text-lg font-semibold text-brand-900 hover:underline">{{ $phone }}</a>
                                 </dd>
                             </div>
@@ -78,6 +80,17 @@
                     </div>
                 @endif
 
+                @if ($deliveryNote)
+                    <div>
+                        <h2 class="text-xl font-semibold text-brand-900">Доставка</h2>
+                        <p class="mt-4 text-brand-900/80">{{ $deliveryNote }}</p>
+                        <p class="mt-2 text-sm text-brand-900/60">
+                            Може и да вземете поръчката от магазина. Пишете ни адреса и ще уточним доставката,
+                            преди да потвърдите.
+                        </p>
+                    </div>
+                @endif
+
                 @if ($socialLinks->isNotEmpty())
                     <div>
                         <h2 class="text-xl font-semibold text-brand-900">Пишете ни</h2>
@@ -94,7 +107,7 @@
                 @if ($mapsEmbedUrl)
                     <div class="overflow-hidden rounded-xl border border-brand-100">
                         <iframe src="{{ $mapsEmbedUrl }}"
-                                title="Карта до PATO"
+                                title="Карта до РАТО"
                                 width="100%"
                                 height="380"
                                 style="border:0"
@@ -106,7 +119,7 @@
                 <div id="faq-cta" class="rounded-xl border border-brand-100 bg-brand-50 p-6 sm:p-8">
                     <h2 class="text-xl font-semibold text-brand-900">Готови сте да поръчате?</h2>
                     <p class="mt-2 text-brand-900/70">
-                        Изберете канал и ни изпратете цвета, количеството и града за доставка.
+                        Изберете начин за връзка и ни изпратете цвета, количеството и града за доставка.
                     </p>
                     <div class="mt-5">
                         <x-ui.button :href="route('order')" variant="accent">Към поръчка</x-ui.button>

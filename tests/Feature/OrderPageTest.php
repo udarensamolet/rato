@@ -62,7 +62,7 @@ class OrderPageTest extends TestCase
     #[Test]
     public function whatsapp_links_carry_the_prefilled_message(): void
     {
-        Setting::put('default_order_message', "Здравейте PATO, искам да направя поръчка.\nЦвят:");
+        Setting::put('default_order_message', "Здравейте РАТО, искам да направя поръчка.\nЦвят:");
 
         $link = SocialLink::create([
             'platform' => SourcePlatform::WhatsApp,
@@ -72,14 +72,14 @@ class OrderPageTest extends TestCase
         ]);
 
         $this->assertStringContainsString('?text=', $link->order_url);
-        $this->assertStringContainsString(rawurlencode('Здравейте PATO'), $link->order_url);
+        $this->assertStringContainsString(rawurlencode('Здравейте РАТО'), $link->order_url);
         $this->assertFalse($link->needs_manual_message);
     }
 
     #[Test]
     public function platforms_without_reliable_prefill_keep_a_clean_url(): void
     {
-        Setting::put('default_order_message', 'Здравейте PATO');
+        Setting::put('default_order_message', 'Здравейте РАТО');
 
         $link = SocialLink::create([
             'platform' => SourcePlatform::Instagram,
@@ -112,13 +112,28 @@ class OrderPageTest extends TestCase
     }
 
     #[Test]
-    public function it_shows_the_copyable_message_template(): void
+    public function the_message_template_is_not_printed_for_copying(): void
     {
-        Setting::put('default_order_message', "Здравейте PATO, искам да направя поръчка.\nЦвят:\nКоличество:");
+        Setting::put('default_order_message', "Здравейте РАТО, искам да направя поръчка.\nЦвят:\nКоличество:");
 
+        // The instructions replace the copy block, so they only render where
+        // the buttons do — with no channel at all the page says so instead.
+        SocialLink::create([
+            'platform' => SourcePlatform::Viber,
+            'label' => 'Viber',
+            'url' => 'viber://chat?number=%2B359894717313',
+            'icon' => 'viber',
+            'is_active' => true,
+        ]);
+
+        // The copy block was removed on 2026-09-18 — customers did not use it.
+        // The template still exists; it rides inside the WhatsApp and mailto
+        // links, which OrderColorPrefillTest covers.
         $this->get('/order')
             ->assertOk()
-            ->assertSee('Копирай текста')
-            ->assertSee('Здравейте PATO, искам да направя поръчка.');
+            ->assertDontSee('Копирай текста')
+            ->assertDontSee('Здравейте РАТО, искам да направя поръчка.')
+            // What replaced it: plain instructions.
+            ->assertSee('Напишете ни нюанса или продукта, количеството и града за доставка.');
     }
 }

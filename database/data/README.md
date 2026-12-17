@@ -1,7 +1,7 @@
 # Vitex Global Collection — data provenance
 
 `vitex-global-collection.json` holds the 1,320 shades of the **Vitex Global Collection**, the fan
-deck PATO tints from. It is imported by `php artisan colors:import-vitex`.
+deck RATO tints from. It is imported by `php artisan colors:import-vitex`.
 
 The file is committed deliberately: production must never depend on an outbound HTTP call at deploy
 time, and the payload must stay greppable in code review.
@@ -78,8 +78,69 @@ rather than guessed at, because the name must match whatever Vitex prints on the
 The importer prints a warning listing any name containing suspect characters. If Vitex fixes them,
 a re-extraction plus a normal import will correct the rows automatically.
 
+# Vitex Colorfull Collection — data provenance
+
+`vitex-colorfull-collection.json` holds the 696 shades of the **Colorfull Collection**, the second
+deck RATO tints from. It is imported by `php artisan colors:import-colorfull`.
+
+## Source
+
+| | |
+| --- | --- |
+| Site | <https://www.vitex.gr/en/thecolorfullcollection/> (the `/bg/` version carries identical swatches) |
+| `robots.txt` | empty — nothing disallowed |
+| Extracted | 2026-09-18 |
+| SHA-256 | see `vitex-colorfull-collection.sha256` |
+
+Unlike the Global Collection, this palette needs no bundle archaeology: it is plain server-rendered
+HTML. Every swatch is a `div.palette_color_item` carrying its hex in the `style` attribute and its
+code plus optional name in `span.Title`.
+
+## Re-extraction procedure
+
+1. GET the page and match
+   `<div class="palette_color_item" style="background: #RRGGBB" data-slug="…"><span class="Title">CODE NAME</span>…`
+2. Split each title into code and name with
+   `/^(CL \d+|NC \d+|KP \d+|\d{3}-\d{2} [A-Z]{1,2}|\d{3,4})\s*(.*)$/u`. A title that does not match
+   must abort the extraction rather than be guessed at.
+3. Record `cool` / `hd` from the "Cool Paint" and "High Durability" markers inside the item.
+4. Write as UTF-8 **without BOM**, LF endings.
+5. Run `php artisan colors:import-colorfull --dry-run` and the test suite. `ColorfullColorImportTest`
+   runs against this committed file, so a truncated extraction fails there.
+6. Update `vitex-colorfull-collection.sha256` and the date above.
+
+## Verified shape
+
+696 records; 696 distinct codes; 696 distinct derived slugs. Five series:
+
+| series | records | named |
+| --- | --- | --- |
+| `CL` | 48 | yes |
+| `NC` | 60 | yes |
+| `KP` | 30 | yes |
+| `NUM` | 36 | yes |
+| `CODE` | 522 | no |
+
+- **522 shades have no name**, only a code such as `900-10 Y`. The importer stores the code as the
+  name so nothing renders blank; `Color::hasOwnName()` tells the two apart, and the catalogue, the
+  page title and the order message all use it.
+- Names are Greek, exactly as the deck prints them. Same rule as the Global names: never
+  hand-translate — put Bulgarian copy in `description`, which the importer never touches.
+- `CODE` is our label for the NCS-style range. Vitex publishes the codes without naming the system,
+  so the site calls them "По код" rather than claiming a standard.
+- **Thirteen four-digit codes also exist in the Global deck** (1020, 1060, 1110 …). The rows coexist
+  because `colors` is unique on (collection, code); slugs are prefixed `colorfull-` so they cannot
+  collide either.
+- `cool` / `hd` mark shades Vitex also lists for its Cool Paint and High Durability ranges. They are
+  stored in `categories` and not surfaced publicly yet.
+- No family, warmth, brightness or companion shades are published for this deck. That is why
+  `/colors` filters it by series while the Global deck keeps its facets — deriving a family from the
+  hex would invent a taxonomy the manufacturer never published.
+
 ## Licensing
 
-The colour names, codes and values are Vitex's. PATO reproduces them as a Vitex tinting partner.
-This is not a redistribution licence — confirm attribution wording with the distributor. Withdrawal
-is `php artisan colors:import-vitex --prune` (deactivates, never deletes) plus deleting this file.
+The colour names, codes and values in **both** fixtures are Vitex's. RATO reproduces them as a Vitex
+tinting partner. This is not a redistribution licence — confirm attribution wording with the
+distributor. Withdrawal is `php artisan colors:import-vitex --prune` and
+`php artisan colors:import-colorfull --prune` (each deactivates, never deletes) plus deleting the
+fixture files.

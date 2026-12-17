@@ -18,9 +18,9 @@
         --}}
         <a href="{{ route('home') }}"
            class="flex shrink-0 items-center gap-2.5 text-xl font-bold tracking-tight text-brand-900"
-           aria-label="{{ setting('site_name', 'PATO') }} — начало">
+           aria-label="{{ setting('site_name', 'РАТО') }} — начало">
             <x-ui.logo variant="mark" decorative class="h-10 w-auto" />
-            <span>{{ setting('site_name', 'PATO') }}</span>
+            <span>{{ setting('site_name', 'РАТО') }}</span>
         </a>
 
         {{-- Desktop navigation --}}

@@ -104,7 +104,7 @@ class FaqAndHoursTest extends TestCase
         // An answer must stand on its own when quoted out of context, so it
         // names the business rather than relying on "we".
         $this->assertStringContainsString(
-            'PATO',
+            'РАТО',
             business()->faq()->pluck('answer')->implode(' ')
         );
     }
@@ -131,6 +131,34 @@ class FaqAndHoursTest extends TestCase
             'Събота: 09:00 – 14:00',
             'Неделя: почивен ден',
         ], business()->formattedHours());
+    }
+
+    #[Test]
+    public function the_seeded_week_matches_the_hours_the_shop_actually_keeps(): void
+    {
+        $this->seed(SettingsSeeder::class);
+
+        $this->assertSame([
+            'Понеделник – Петък: 08:30 – 19:00',
+            'Събота: 08:30 – 15:00',
+            'Неделя: почивен ден',
+        ], business()->formattedHours());
+    }
+
+    #[Test]
+    public function the_seeded_contact_details_are_complete_enough_to_publish(): void
+    {
+        $this->seed(SettingsSeeder::class);
+
+        $business = business();
+
+        $this->assertSame('0894 717 313', $business->phone());
+        $this->assertSame('ул. Константин Стоилов 55, София', $business->addressLine());
+        $this->assertSame('София', $business->locality());
+
+        // A real phone and a real address together lift the gate on structured
+        // data: the shop now publishes a LocalBusiness entry rather than none.
+        $this->assertTrue($business->isComplete());
     }
 
     #[Test]

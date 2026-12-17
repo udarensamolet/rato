@@ -2,6 +2,8 @@
 
 namespace App\Filament\Resources\Products\Schemas;
 
+use App\Enums\TintPalette;
+use Filament\Forms\Components\CheckboxList;
 use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
@@ -45,6 +47,25 @@ class ProductForm
                             ->columnSpanFull(),
                     ]),
 
+                Section::make('Категория и тониране')
+                    ->description('Категорията определя в коя секция на „Продукти“ се показва продуктът — може и в двете. Продукт без категория се показва в „Други продукти“.')
+                    ->columns(2)
+                    ->schema([
+                        Toggle::make('is_interior')
+                            ->label('За интериор')
+                            ->default(false),
+
+                        Toggle::make('is_exterior')
+                            ->label('За екстериор')
+                            ->default(false),
+
+                        CheckboxList::make('tint_palettes')
+                            ->label('Тонира се в палитри')
+                            ->options(TintPalette::options())
+                            ->helperText('Оставете празно за продукти, които не се тонират — например бели, безцветни или полупрозрачни грундове.')
+                            ->columnSpanFull(),
+                    ]),
+
                 Section::make('Цена и срок')
                     ->columns(2)
                     ->schema([
@@ -54,7 +75,7 @@ class ProductForm
                             ->minValue(0)
                             ->step('0.01')
                             ->prefix('от')
-                            ->suffix('лв.')
+                            ->suffix('€')
                             ->helperText('Ориентировъчна цена. Сайтът не приема плащания.'),
 
                         TextInput::make('estimated_time')

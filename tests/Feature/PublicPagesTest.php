@@ -2,6 +2,7 @@
 
 namespace Tests\Feature;
 
+use App\Enums\ColorCollection;
 use App\Models\Color;
 use App\Models\Product;
 use App\Models\Setting;
@@ -32,11 +33,11 @@ class PublicPagesTest extends TestCase
     #[DataProvider('publicRoutes')]
     public function public_pages_return_ok(string $path): void
     {
-        Setting::put('site_name', 'PATO');
+        Setting::put('site_name', 'РАТО');
 
         $this->get($path)
             ->assertOk()
-            ->assertSee('PATO', escape: false);
+            ->assertSee('РАТО', escape: false);
     }
 
     #[Test]
@@ -48,16 +49,21 @@ class PublicPagesTest extends TestCase
     #[Test]
     public function colors_page_shows_active_colors_and_hides_inactive_ones(): void
     {
+        // Imported shades: /colors lists the Vitex deck, not the house shades.
         Color::create([
             'name' => 'Активен нюанс',
             'slug' => 'aktiven-nyuans',
             'hex_code' => '#164A41',
+            'collection' => ColorCollection::VitexGlobal,
+            'code' => '0001',
             'is_active' => true,
         ]);
 
         Color::create([
             'name' => 'Скрит нюанс',
             'slug' => 'skrit-nyuans',
+            'collection' => ColorCollection::VitexGlobal,
+            'code' => '0002',
             'hex_code' => '#000000',
             'is_active' => false,
         ]);
@@ -94,8 +100,10 @@ class PublicPagesTest extends TestCase
     #[Test]
     public function colors_and_offers_respect_sort_order(): void
     {
-        Color::create(['name' => 'Втори', 'slug' => 'vtori', 'sort_order' => 20, 'is_active' => true]);
-        Color::create(['name' => 'Първи', 'slug' => 'parvi', 'sort_order' => 10, 'is_active' => true]);
+        $deck = ['collection' => ColorCollection::VitexGlobal, 'is_active' => true];
+
+        Color::create([...$deck, 'name' => 'Втори', 'slug' => 'vtori', 'code' => '0020', 'sort_order' => 20]);
+        Color::create([...$deck, 'name' => 'Първи', 'slug' => 'parvi', 'code' => '0010', 'sort_order' => 10]);
 
         $content = $this->get('/colors')->assertOk()->getContent();
 

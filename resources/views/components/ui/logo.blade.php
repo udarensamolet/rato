@@ -19,7 +19,7 @@
          @if ($decorative)
              alt="" aria-hidden="true"
          @else
-             alt="{{ setting('site_name', 'PATO') }}"
+             alt="{{ setting('site_name', 'РАТО') }}"
          @endif
          {{-- Reserves the width before the file loads, so the header does not shift. --}}
          @if ($ratio) style="aspect-ratio: {{ $ratio }}" @endif

@@ -8,7 +8,7 @@ use Filament\Support\Contracts\HasLabel;
 /**
  * How quickly a colour can be supplied.
  *
- * PATO tints most shades on site, so availability is about turnaround
+ * RATO tints most shades on site, so availability is about turnaround
  * rather than stock on a shelf.
  */
 enum AvailabilityStatus: string implements HasColor, HasLabel

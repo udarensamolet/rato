@@ -43,7 +43,7 @@ class ImportVitexColors extends Command
     /** Key holding the colour array inside the fixture. */
     private const SOURCE_KEY = 'Global Collection';
 
-    /** Imported rows sort after PATO shades (which use 10-999). */
+    /** Imported rows sort after RATO shades (which use 10-999). */
     private const SORT_BASE = 10_000;
 
     private const SORT_STEP = 10;

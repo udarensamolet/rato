@@ -8,7 +8,7 @@
 
 <x-layouts.public
     :title="null"
-    :description="setting('seo_description', 'PATO предлага строителни материали и тониране на бои на място. Изберете цвят и ни пишете в удобен за вас канал.')">
+    :description="setting('seo_description', 'РАТО предлага строителни материали и тониране на бои на място. Изберете цвят и ни пишете по удобния за вас начин.')">
 
     {{-- Hero --}}
     <section class="border-b border-brand-100 bg-brand-50">
@@ -19,17 +19,18 @@
                 </p>
 
                 <h1 class="mt-3 text-3xl font-bold leading-tight tracking-tight text-brand-900 sm:text-4xl lg:text-5xl">
-                    Тониране на бои{{ $inCity }}.<br>Смесено на място, докато чакате.
+                    Тониране на бои{{ $inCity }}.<br> Смесено на място, докато чакате.
                 </h1>
 
                 {{--
                     A plain, self-contained statement of what the business is and
                     does. This is the sentence an answer engine quotes, so it
-                    names PATO rather than saying "we".
+                    names RATO rather than saying "we".
                 --}}
                 <p class="mt-5 max-w-xl text-lg leading-relaxed text-brand-900/75">
-                    PATO е магазин за строителни материали{{ $inCity }} с колорит на място: избирате нюанс от
-                    каталога Vitex Global Collection и го тонираме пред вас, обикновено за под 15 минути.
+                    РАТО е магазин за строителни материали{{ $inCity }} с тониране на бои на място: избирате
+                    нюанс от палитрите Vitex Global Collection и Colorfull Collection и го смесваме пред вас,
+                    обикновено за под 15 минути.
                     При нас ще намерите още грундове, мазилки, лепила и всичко необходимо за ремонта.
                 </p>
 
@@ -41,6 +42,10 @@
                 <p class="mt-5 text-sm text-brand-900/60">
                     Без онлайн плащане и без регистрация — пишете ни там, където ви е удобно.
                 </p>
+
+                @if ($deliveryNote = $business->deliveryNote())
+                    <p class="mt-2 text-sm font-semibold text-brand-700">{{ $deliveryNote }}</p>
+                @endif
             </div>
 
             {{-- Decorative swatch stack, built from the brand palette. --}}
@@ -53,12 +58,12 @@
         </div>
     </section>
 
-    {{-- What PATO does --}}
+    {{-- What RATO does --}}
     <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <x-ui.section-heading
             eyebrow="За нас"
-            title="Какво предлага PATO"
-            lead="Малък склад с голям избор — и колорит, който работи всеки ден." />
+            title="Какво предлага РАТО"
+            lead="Малък склад с голям избор и тониране на бои на място." />
 
         <div class="mt-10 grid gap-6 sm:grid-cols-3">
             @foreach ([
@@ -73,30 +78,6 @@
             @endforeach
         </div>
     </section>
-
-    {{-- Featured colours --}}
-    @if ($colors->isNotEmpty())
-        <section class="border-y border-brand-100 bg-brand-50/60">
-            <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-                <div class="flex flex-wrap items-end justify-between gap-4">
-                    <x-ui.section-heading
-                        eyebrow="Цветове"
-                        title="Популярни нюанси"
-                        lead="Малка част от каталога. Ако не намирате вашия цвят, донесете мостра — ще я насрещнем." />
-
-                    <a href="{{ route('colors') }}" class="text-sm font-semibold text-brand-700 hover:underline">
-                        Всички цветове →
-                    </a>
-                </div>
-
-                <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                    @foreach ($colors as $color)
-                        <x-ui.color-card :color="$color" />
-                    @endforeach
-                </div>
-            </div>
-        </section>
-    @endif
 
     {{-- Featured products --}}
     @if ($products->isNotEmpty())
@@ -131,7 +112,7 @@
             <ol class="mt-10 grid gap-6 sm:grid-cols-3">
                 @foreach ([
                     ['Изберете', 'Разгледайте цветовете и продуктите и запишете какво ви трябва.'],
-                    ['Пишете ни', 'Изберете канал — Viber, WhatsApp, Messenger, Instagram, Telegram или телефон.'],
+                    ['Пишете ни', 'Изберете удобния за вас начин — Viber, WhatsApp, Messenger, Instagram, Telegram или телефон.'],
                     ['Потвърждаваме', 'Връщаме се с цена, срок и начин на получаване.'],
                 ] as $index => [$heading, $body])
                     <li class="rounded-xl border border-brand-100 bg-white p-6 shadow-sm">
@@ -145,7 +126,7 @@
             </ol>
 
             <div class="mt-10">
-                <x-ui.button :href="route('order')" variant="accent">Виж каналите за поръчка</x-ui.button>
+                <x-ui.button :href="route('order')" variant="accent">Виж начините за поръчка</x-ui.button>
             </div>
         </div>
     </section>
@@ -159,8 +140,8 @@
             </div>
 
             <div class="flex flex-wrap gap-3">
-                @if ($phone = setting('phone'))
-                    <x-ui.button :href="'tel:'.preg_replace('/\s+/', '', $phone)" variant="accent">
+                @if ($phone = $business->phone())
+                    <x-ui.button :href="'tel:'.$business->phoneForLinks()" variant="accent">
                         {{ $phone }}
                     </x-ui.button>
                 @endif

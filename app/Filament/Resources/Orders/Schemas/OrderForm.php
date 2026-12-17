@@ -19,7 +19,7 @@ class OrderForm
         return $schema
             ->components([
                 Section::make('Клиент')
-                    ->description('Данните се въвеждат ръчно, след като клиентът се е свързал с PATO.')
+                    ->description('Данните се въвеждат ръчно, след като клиентът се е свързал с РАТО.')
                     ->columns(2)
                     ->schema([
                         TextInput::make('customer_name')
@@ -34,7 +34,7 @@ class OrderForm
                             ->helperText('Телефон, имейл или потребителско име в социалната мрежа.'),
 
                         Select::make('source_platform')
-                            ->label('Канал на заявката')
+                            ->label('Платформа на заявката')
                             ->options(SourcePlatform::class)
                             ->required()
                             ->native(false),
@@ -46,7 +46,7 @@ class OrderForm
                             ->disabled()
                             ->dehydrated(false)
                             ->placeholder('Генерира се автоматично при запис')
-                            ->helperText('Формат: PATO-{година}-{пореден номер}.')
+                            ->helperText('Формат: RATO-{година}-{пореден номер}.')
                             ->visibleOn('edit'),
                     ]),
 

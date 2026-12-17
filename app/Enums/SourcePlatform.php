@@ -6,7 +6,7 @@ use Filament\Support\Contracts\HasColor;
 use Filament\Support\Contracts\HasLabel;
 
 /**
- * Channel through which a customer reached PATO.
+ * Channel through which a customer reached RATO.
  *
  * Used both to tag manual orders and to identify social ordering links.
  */

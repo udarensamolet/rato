@@ -18,7 +18,7 @@ namespace App\Support;
  */
 class Brand
 {
-    /** Logo including the PATO wordmark. */
+    /** Logo including the RATO wordmark. */
     public const FULL = 'logo.svg';
 
     /** Symbol only, no text. */

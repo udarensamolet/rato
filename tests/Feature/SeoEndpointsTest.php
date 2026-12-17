@@ -140,7 +140,7 @@ class SeoEndpointsTest extends TestCase
 
         $this->assertStringStartsWith('text/plain', (string) $response->headers->get('Content-Type'));
 
-        $response->assertSee('PATO', escape: false);
+        $response->assertSee('РАТО', escape: false);
         $response->assertSee('Пловдив', escape: false);
         $response->assertSee('+359 88 123 4567', escape: false);
         $response->assertSee('Понеделник: 08:30 – 18:00', escape: false);
@@ -178,7 +178,7 @@ class SeoEndpointsTest extends TestCase
 
         $this->get('/colors/'.$color->slug)
             ->assertOk()
-            ->assertDontSee('name="robots"', escape: false);
+            ->assertDontSee('noindex', escape: false);
     }
 
     #[Test]
@@ -187,7 +187,10 @@ class SeoEndpointsTest extends TestCase
         foreach (['/', '/colors', '/offers', '/order', '/contact'] as $path) {
             $this->get($path)
                 ->assertOk()
-                ->assertDontSee('name="robots"', escape: false);
+                ->assertDontSee('noindex', escape: false)
+                // Without max-image-preview Google caps the preview at a
+                // thumbnail; the social card is 1200x630 for a reason.
+                ->assertSee('content="index,follow,max-image-preview:large"', escape: false);
         }
     }
 

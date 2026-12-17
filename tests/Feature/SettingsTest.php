@@ -40,8 +40,8 @@ class SettingsTest extends TestCase
         Setting::put('site_name', 'Старо име');
         $this->assertSame('Старо име', setting('site_name'));
 
-        Setting::put('site_name', 'PATO');
-        $this->assertSame('PATO', setting('site_name'));
+        Setting::put('site_name', 'РАТО');
+        $this->assertSame('РАТО', setting('site_name'));
     }
 
     #[Test]

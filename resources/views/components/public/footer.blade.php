@@ -1,6 +1,6 @@
 @php
-    // Brand social profiles, managed on the settings page. These are PATO's
-    // own accounts — the footer credits PATO only.
+    // Brand social profiles, managed on the settings page. These are RATO's
+    // own accounts — the footer credits RATO only.
     $socials = collect([
         ['url' => setting('instagram_url'), 'label' => 'Instagram', 'icon' => 'instagram'],
         ['url' => setting('facebook_url'), 'label' => 'Facebook', 'icon' => 'facebook'],
@@ -31,7 +31,7 @@
                     <x-ui.logo class="h-14 w-auto" />
                 </span>
             @else
-                <p class="text-lg font-bold">{{ setting('site_name', 'PATO') }}</p>
+                <p class="text-lg font-bold">{{ setting('site_name', 'РАТО') }}</p>
             @endif
             <p class="mt-3 text-sm leading-relaxed text-brand-300">
                 {{ setting('tagline', 'Строителни материали и тониране на бои на място.') }}
@@ -59,7 +59,7 @@
             <h2 class="text-sm font-semibold uppercase tracking-wide text-brand-300">Контакти</h2>
             <ul class="mt-4 space-y-2 text-sm">
                 @if ($phone)
-                    <li><a href="tel:{{ preg_replace('/\s+/', '', $phone) }}" class="hover:underline">{{ $phone }}</a></li>
+                    <li><a href="tel:{{ $business->phoneForLinks() }}" class="hover:underline">{{ $phone }}</a></li>
                 @endif
                 @if ($email)
                     <li><a href="mailto:{{ $email }}" class="hover:underline">{{ $email }}</a></li>
@@ -80,6 +80,11 @@
                     <p class="mt-2 text-sm text-brand-300/80">{{ $note }}</p>
                 @endif
             @endif
+
+            {{-- Composed from the delivery threshold; hidden when it is unset. --}}
+            @if ($delivery = $business->deliveryNote())
+                <p class="mt-6 text-sm font-medium text-accent-500">{{ $delivery }}</p>
+            @endif
         </div>
 
         <div>
@@ -95,8 +100,25 @@
     </div>
 
     <div class="border-t border-white/10">
-        <div class="mx-auto max-w-6xl px-4 py-5 text-xs text-brand-300 sm:px-6">
-            © {{ now()->year }} {{ setting('site_name', 'PATO') }}. Всички права запазени.
+        <div class="mx-auto flex max-w-6xl flex-wrap gap-x-4 gap-y-1 px-4 py-5 text-xs text-brand-300 sm:px-6">
+            <span>© {{ now()->year }} {{ setting('site_name', 'РАТО') }}. Всички права запазени.</span>
+            {{-- Trader identity, the same values handed to search engines. Blank until entered. --}}
+            @php
+                $legal = array_filter([
+                    $business->legalName(),
+                    $business->companyId() ? 'ЕИК '.$business->companyId() : null,
+                    $business->vatNumber() ? 'ДДС № '.$business->vatNumber() : null,
+                ]);
+            @endphp
+            @if ($legal !== [])
+                <span>{{ implode(' · ', $legal) }}</span>
+            @endif
+
+            <span class="sm:ml-auto">
+                Made by
+                <a href="https://badcatlabs.com" target="_blank" rel="noopener noreferrer"
+                   class="font-medium text-white hover:underline">BadCat Labs</a>
+            </span>
         </div>
     </div>
 </footer>

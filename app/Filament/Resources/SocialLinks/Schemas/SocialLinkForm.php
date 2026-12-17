@@ -30,7 +30,7 @@ class SocialLinkForm
     {
         return $schema
             ->components([
-                Section::make('Канал за поръчка')
+                Section::make('Начин за поръчка')
                     ->description('Тези записи изграждат бутоните на страница „Поръчай“.')
                     ->columns(2)
                     ->schema([
@@ -73,14 +73,14 @@ class SocialLinkForm
                         Toggle::make('is_active')
                             ->label('Активен')
                             ->default(true)
-                            ->helperText('Само активните канали се показват на сайта.'),
+                            ->helperText('Само активните начини се показват на сайта.'),
                     ]),
 
                 Section::make('Съобщение')
                     ->description('Ако е празно, се използва общото съобщение от „Настройки“. Автоматично попълване е възможно само при WhatsApp и имейл — при останалите платформи клиентът копира текста.')
                     ->schema([
                         Textarea::make('prefilled_message')
-                            ->label('Съобщение за този канал')
+                            ->label('Съобщение за този начин')
                             ->rows(5)
                             ->maxLength(1000)
                             ->columnSpanFull(),

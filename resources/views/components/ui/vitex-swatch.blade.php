@@ -14,5 +14,6 @@
           role="img"
           aria-label="Мостра на цвят {{ $color->name }}"></span>
     <span class="mt-1.5 block truncate px-0.5 font-mono text-[11px] text-brand-900/60">{{ $color->code }}</span>
-    <span class="block truncate px-0.5 text-xs text-brand-900">{{ $color->name }}</span>
+    {{-- 522 Colorfull shades ship as a bare code; the blank keeps tiles the same height. --}}
+    <span class="block truncate px-0.5 text-xs text-brand-900">{!! $color->hasOwnName() ? e($color->name) : '&nbsp;' !!}</span>
 </a>

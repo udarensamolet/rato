@@ -8,7 +8,7 @@ return new class extends Migration
 {
     /**
      * Orders are created by an admin in Filament after the customer has
-     * contacted PATO. There is no public write path to this table.
+     * contacted RATO. There is no public write path to this table.
      *
      * Customer details are kept inline rather than in a separate customers
      * table: v1 does not need customer history or de-duplication.
@@ -17,7 +17,7 @@ return new class extends Migration
     {
         Schema::create('orders', function (Blueprint $table) {
             $table->id();
-            // Format: PATO-{year}-{000001}. Retained so a future public
+            // Format: RATO-{year}-{000001}. Retained so a future public
             // status-lookup page can key on it.
             $table->string('order_number')->unique();
             $table->string('customer_name');

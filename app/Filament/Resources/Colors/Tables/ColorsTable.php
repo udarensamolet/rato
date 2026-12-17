@@ -110,7 +110,7 @@ class ColorsTable
                     ->toggleable(isToggledHiddenByDefault: true),
             ])
             ->filters([
-                // Defaults to PATO so the owner lands on their own dozen shades
+                // Defaults to RATO so the owner lands on their own dozen shades
                 // and today's workflow (including reordering) is unchanged.
                 SelectFilter::make('collection')
                     ->label('Колекция')

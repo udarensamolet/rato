@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Route;
 /*
  | Public website — GET only.
  |
- | PATO is a catalogue and social-ordering gateway, not a shop. There is
+ | RATO is a catalogue and social-ordering gateway, not a shop. There is
  | deliberately no cart, no checkout, no public order form and no customer
  | accounts, so no write routes exist here. Everything a visitor can do ends
  | in an outbound link to a messaging channel.

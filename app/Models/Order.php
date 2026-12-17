@@ -11,7 +11,7 @@ use Illuminate\Support\Facades\DB;
 /**
  * A manually recorded order.
  *
- * Created only in the admin panel, after a customer has contacted PATO by
+ * Created only in the admin panel, after a customer has contacted RATO by
  * message or phone. The public site has no write path to this model.
  */
 class Order extends Model
@@ -51,7 +51,7 @@ class Order extends Model
     }
 
     /**
-     * Next order number for the current year, e.g. PATO-2026-000001.
+     * Next order number for the current year, e.g. RATO-2026-000001.
      *
      * The row lock makes concurrent admin saves safe on MySQL; it is a no-op
      * on SQLite, which is only used by the test suite.
@@ -59,7 +59,7 @@ class Order extends Model
     public static function generateOrderNumber(?int $year = null): string
     {
         $year ??= (int) now()->format('Y');
-        $prefix = sprintf('PATO-%d-', $year);
+        $prefix = sprintf('RATO-%d-', $year);
 
         return DB::transaction(function () use ($prefix): string {
             $latest = static::query()

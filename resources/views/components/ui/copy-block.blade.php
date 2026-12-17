@@ -34,7 +34,8 @@
      }"
      {{ $attributes->merge(['class' => 'rounded-xl border border-brand-100 bg-brand-50 p-5']) }}>
     <div class="flex flex-wrap items-center justify-between gap-3">
-        <h3 class="font-semibold text-brand-900">Готово съобщение за поръчка</h3>
+        {{-- A label for the box, not a document section, so not a heading. --}}
+        <p class="font-semibold text-brand-900">Готово съобщение за поръчка</p>
 
         <button type="button"
                 @click="copy()"

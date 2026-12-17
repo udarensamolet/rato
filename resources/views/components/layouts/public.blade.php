@@ -1,10 +1,23 @@
 @php
-    $siteName = setting('site_name', 'PATO');
+    $siteName = setting('site_name', 'РАТО');
     $metaTitle = trim($title ?? '') !== '' ? $title . ' — ' . $siteName : setting('seo_title', $siteName);
     $metaDescription = $description ?? setting('seo_description', '');
     // Pages with filterable query strings pass an explicit canonical so that
     // every facet combination points back at one indexable URL.
     $canonicalUrl = $canonical ?? url()->current();
+    // Indexable unless the page says otherwise. max-image-preview:large lets
+    // Google show the full-size social card; without it previews stay small.
+    $robotsContent = $robots ?? 'index,follow,max-image-preview:large';
+
+    // Owners paste the whole <meta> tag from Search Console as often as the
+    // bare token, so accept either and emit only the token.
+    $verificationToken = function (?string $value): ?string {
+        if (blank($value)) {
+            return null;
+        }
+
+        return preg_match('/content=["\']([^"\']+)["\']/', $value, $m) ? $m[1] : trim($value);
+    };
 
     use App\Support\Brand;
     use App\Support\StructuredData;
@@ -22,6 +35,10 @@
     $structuredData = app(StructuredData::class);
     $schemas = array_merge(
         [$structuredData->localBusiness(), $structuredData->website()],
+        // Every page describes itself too; error pages opt out with :page-type="false".
+        ($pageType ?? 'WebPage') === false
+            ? []
+            : [$structuredData->webPage($pageType ?? 'WebPage', $canonicalUrl, $metaTitle, $metaDescription)],
         (array) ($schemas ?? []),
     );
 @endphp
@@ -35,9 +52,14 @@
     <meta name="description" content="{{ $metaDescription }}">
     <meta name="theme-color" content="#164A41">
     <link rel="canonical" href="{{ $canonicalUrl }}">
-    @isset($robots)
-        <meta name="robots" content="{{ $robots }}">
-    @endisset
+    <meta name="robots" content="{{ $robotsContent }}">
+    @if ($googleToken = $verificationToken(setting('google_site_verification')))
+        <meta name="google-site-verification" content="{{ $googleToken }}">
+    @endif
+    {{-- Bing's index also feeds ChatGPT search and Copilot answers. --}}
+    @if ($bingToken = $verificationToken(setting('bing_site_verification')))
+        <meta name="msvalidate.01" content="{{ $bingToken }}">
+    @endif
 
     {{-- Declared explicitly so browsers do not fall back to /favicon.ico. --}}
     @if ($iconSvg)
@@ -58,6 +80,7 @@
         <meta property="og:image" content="{{ $socialImage }}">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
+        <meta property="og:image:alt" content="{{ $siteName }}">
         <meta name="twitter:card" content="summary_large_image">
     @endif
 

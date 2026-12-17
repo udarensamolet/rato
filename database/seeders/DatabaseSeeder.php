@@ -18,6 +18,7 @@ class DatabaseSeeder extends Seeder
             SettingsSeeder::class,
             ColorSeeder::class,
             VitexColorSeeder::class,
+            ColorfullColorSeeder::class,
             ProductSeeder::class,
             SocialLinkSeeder::class,
             OrderSeeder::class,

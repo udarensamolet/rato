@@ -38,7 +38,7 @@ class AdminPanelSmokeTest extends TestCase
         parent::setUp();
 
         $admin = User::create([
-            'name' => 'PATO администратор',
+            'name' => 'РАТО администратор',
             'email' => 'admin@pato.bg',
             'password' => Hash::make('password'),
             'is_admin' => true,
@@ -209,7 +209,7 @@ class AdminPanelSmokeTest extends TestCase
         // regression here silently empties the schema and the /llms.txt brief.
         Livewire::test(ManageSettings::class)
             ->fillForm([
-                'site_name' => 'PATO',
+                'site_name' => 'РАТО',
                 'street_address' => 'ул. Иван Вазов 15',
                 'address_locality' => 'Пловдив',
                 BusinessProfile::HOURS_KEY => [
@@ -240,7 +240,7 @@ class AdminPanelSmokeTest extends TestCase
     public function the_colour_indexing_toggle_persists_as_a_string(): void
     {
         Livewire::test(ManageSettings::class)
-            ->fillForm(['site_name' => 'PATO', 'index_color_pages' => true])
+            ->fillForm(['site_name' => 'РАТО', 'index_color_pages' => true])
             ->call('save')
             ->assertHasNoFormErrors();
 
@@ -253,14 +253,14 @@ class AdminPanelSmokeTest extends TestCase
     {
         Livewire::test(ManageSettings::class)
             ->fillForm([
-                'site_name' => 'PATO',
+                'site_name' => 'РАТО',
                 'phone' => '+359 88 999 8877',
-                'default_order_message' => "Здравейте PATO, искам да направя поръчка.\nЦвят:",
+                'default_order_message' => "Здравейте РАТО, искам да направя поръчка.\nЦвят:",
             ])
             ->call('save')
             ->assertHasNoFormErrors();
 
         $this->assertSame('+359 88 999 8877', Setting::get('phone'));
-        $this->assertStringContainsString('Здравейте PATO', (string) Setting::get('default_order_message'));
+        $this->assertStringContainsString('Здравейте РАТО', (string) Setting::get('default_order_message'));
     }
 }

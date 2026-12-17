@@ -2,7 +2,7 @@
 
 {{--
     One ordering channel. Always an outbound link — nothing is submitted to
-    PATO's server from this page.
+    RATO's server from this page.
 
     When a message is passed (the order page personalises it with the chosen
     colour) the href must be rebuilt from it, not just the copy block: WhatsApp

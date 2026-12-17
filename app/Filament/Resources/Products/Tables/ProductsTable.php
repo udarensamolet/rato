@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Products\Tables;
 
+use App\Enums\TintPalette;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
@@ -30,9 +31,24 @@ class ProductsTable
                     ->sortable()
                     ->wrap(),
 
+                IconColumn::make('is_interior')
+                    ->label('Интериор')
+                    ->boolean(),
+
+                IconColumn::make('is_exterior')
+                    ->label('Екстериор')
+                    ->boolean(),
+
+                TextColumn::make('tint_palettes')
+                    ->label('Тонира се в')
+                    ->badge()
+                    ->formatStateUsing(fn (string $state): string => TintPalette::tryFrom($state)?->shortLabel() ?? $state)
+                    ->placeholder('Не се тонира')
+                    ->toggleable(),
+
                 TextColumn::make('starting_price')
                     ->label('От цена')
-                    ->money('BGN')
+                    ->money('EUR')
                     ->sortable(),
 
                 TextColumn::make('estimated_time')
@@ -59,6 +75,14 @@ class ProductsTable
                     ->label('Активни')
                     ->trueLabel('Само активни')
                     ->falseLabel('Само неактивни')
+                    ->placeholder('Всички'),
+
+                TernaryFilter::make('is_interior')
+                    ->label('За интериор')
+                    ->placeholder('Всички'),
+
+                TernaryFilter::make('is_exterior')
+                    ->label('За екстериор')
                     ->placeholder('Всички'),
             ])
             ->recordActions([

@@ -37,6 +37,7 @@ class Color extends Model
         'chroma',
         'categories',
         'related_codes',
+        'series',
         'source_hash',
     ];
 
@@ -77,20 +78,31 @@ class Color extends Model
     }
 
     /**
-     * PATO's own curated shades.
+     * RATO's own curated shades.
      *
-     * The home page and the curated block on /colors must always use this —
-     * without it they silently backfill with imported English names.
+     * The curated block on /colors must always use this — without it the block
+     * silently backfills with imported English names.
      */
     public function scopePato(Builder $query): Builder
     {
         return $query->where('collection', ColorCollection::Pato);
     }
 
-    /** The imported Vitex fan deck. */
+    /** The imported Vitex Global Collection deck — 1,320 four-digit codes. */
     public function scopeVitex(Builder $query): Builder
     {
         return $query->where('collection', ColorCollection::VitexGlobal);
+    }
+
+    /** The imported Vitex Colorfull Collection — CL / NC / KP / NCS-style codes. */
+    public function scopeColorfull(Builder $query): Builder
+    {
+        return $query->where('collection', ColorCollection::VitexColorfull);
+    }
+
+    public function scopeInCollection(Builder $query, ColorCollection $collection): Builder
+    {
+        return $query->where('collection', $collection);
     }
 
     public function isImported(): bool
@@ -98,12 +110,26 @@ class Color extends Model
         return $this->collection?->isImported() ?? false;
     }
 
-    /** e.g. "Vitex 0139 — Soufflé"; falls back to the plain name for house shades. */
+    /**
+     * e.g. "Vitex 0139 — Soufflé"; "Vitex 920-10 YR" for the 522 Colorfull
+     * shades the manufacturer ships as a code alone (the importer stores the
+     * code as the name there); the plain name for house shades.
+     */
     public function displayLabel(): string
     {
-        return $this->isImported() && filled($this->code)
-            ? 'Vitex '.$this->code.' — '.$this->name
-            : (string) $this->name;
+        if (! $this->isImported() || blank($this->code)) {
+            return (string) $this->name;
+        }
+
+        return $this->name === $this->code
+            ? 'Vitex '.$this->code
+            : 'Vitex '.$this->code.' — '.$this->name;
+    }
+
+    /** Whether the manufacturer gave this shade a name of its own. */
+    public function hasOwnName(): bool
+    {
+        return filled($this->name) && $this->name !== $this->code;
     }
 
     /**

@@ -27,7 +27,7 @@ class OrderColorPrefillTest extends TestCase
     private function template(): void
     {
         Setting::put('default_order_message', implode("\n", [
-            'Здравейте PATO, искам да направя поръчка.',
+            'Здравейте РАТО, искам да направя поръчка.',
             'Цвят:',
             'Количество:',
             'Град за доставка:',
@@ -95,16 +95,19 @@ class OrderColorPrefillTest extends TestCase
     }
 
     #[Test]
-    public function the_copy_block_shows_the_selected_colour_on_the_existing_line(): void
+    public function the_selected_colour_fills_the_templates_empty_line(): void
     {
         $this->template();
         $this->color();
 
-        $this->get('/order?color=0741')
-            ->assertOk()
-            // Fills the template's empty line rather than appending a second one.
-            ->assertSee('Цвят: Vitex 0741 — Turning Leaf')
-            ->assertDontSee("Цвят:\nКоличество:", escape: false);
+        // Checked on the composed message, not the markup: the copy block was
+        // removed on 2026-09-18, so the text now only travels inside the
+        // WhatsApp and mailto links.
+        $message = (string) $this->get('/order?color=0741')->assertOk()->viewData('orderMessage');
+
+        // Fills the template's empty line rather than appending a second one.
+        $this->assertStringContainsString('Цвят: Vitex 0741 — Turning Leaf', $message);
+        $this->assertStringNotContainsString("Цвят:\nКоличество:", $message);
     }
 
     #[Test]
@@ -148,7 +151,11 @@ class OrderColorPrefillTest extends TestCase
             $response = $this->get('/order?color='.urlencode($bad))->assertOk();
 
             $response->assertDontSee('Избран нюанс');
-            $response->assertSee('Здравейте PATO, искам да направя поръчка.');
+            // The template still goes out, just without a colour line filled in.
+            $this->assertStringContainsString(
+                'Здравейте РАТО, искам да направя поръчка.',
+                (string) $response->viewData('orderMessage')
+            );
         }
     }
 
@@ -172,7 +179,7 @@ class OrderColorPrefillTest extends TestCase
         $this->get('/order')
             ->assertOk()
             ->assertDontSee('Избран нюанс')
-            ->assertSee(rawurlencode('Здравейте PATO'), escape: false);
+            ->assertSee(rawurlencode('Здравейте РАТО'), escape: false);
     }
 
     #[Test]

@@ -19,7 +19,9 @@
     <details> is the disclosure widget here on purpose — it needs zero
     JavaScript and avoids adding a third Alpine component to the project.
 --}}
-<form method="GET" action="{{ route('colors') }}" {{ $attributes->merge(['class' => 'rounded-xl border border-brand-100 bg-white p-4 shadow-sm']) }}>
+{{-- The #vitex fragment survives GET submission, so the reloaded page lands on
+     the results instead of scrolling the reader back to the top. --}}
+<form method="GET" action="{{ route('colors') }}#vitex" {{ $attributes->merge(['class' => 'rounded-xl border border-brand-100 bg-white p-4 shadow-sm']) }}>
     <div class="grid gap-3 sm:grid-cols-[1fr_auto_auto] sm:items-end">
         <div>
             <label for="filter-q" class="mb-1 block text-sm font-medium text-brand-900">Търсене по код или име</label>

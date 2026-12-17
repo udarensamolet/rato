@@ -11,7 +11,7 @@ class CreateColor extends CreateRecord
     protected static string $resource = ColorResource::class;
 
     /**
-     * Hand-created colours always belong to PATO. Without this a new row could
+     * Hand-created colours always belong to RATO. Without this a new row could
      * land in the imported namespace and collide with a future import.
      */
     protected function mutateFormDataBeforeCreate(array $data): array

@@ -1,6 +1,8 @@
-@props(['product'])
+@props(['product', 'anchor' => false])
 
-<article class="flex flex-col overflow-hidden rounded-xl border border-brand-100 bg-white shadow-sm transition hover:shadow-md">
+{{-- With an anchor, /offers#{slug} deep-links to the card; llms.txt and the ItemList cite it. --}}
+<article @if ($anchor) id="{{ $product->slug }}" @endif
+         class="flex scroll-mt-24 flex-col overflow-hidden rounded-xl border border-brand-100 bg-white shadow-sm transition hover:shadow-md">
     @if ($product->image)
         <img src="{{ asset('storage/'.$product->image) }}"
              alt="{{ $product->name }}"
@@ -23,12 +25,27 @@
             <p class="text-sm leading-relaxed text-brand-900/70">{{ $product->description }}</p>
         @endif
 
+        @php($palettes = $product->tintPalettes())
+
+        @if ($palettes->isNotEmpty())
+            <div class="flex flex-wrap items-center gap-2 text-sm">
+                <span class="text-brand-900/60">Тонира се в:</span>
+                @foreach ($palettes as $palette)
+                    <a href="{{ $palette->url() }}"
+                       @unless ($palette->isBrowsableHere()) target="_blank" rel="noopener noreferrer" @endunless
+                       class="rounded-full bg-accent-100 px-2.5 py-0.5 text-xs font-semibold text-brand-900 transition hover:bg-accent-500/30">
+                        {{ $palette->shortLabel() }}
+                    </a>
+                @endforeach
+            </div>
+        @endif
+
         <dl class="mt-auto space-y-1 pt-2 text-sm">
             @if ($product->starting_price !== null)
                 <div class="flex items-baseline gap-2">
                     <dt class="text-brand-900/60">Цена:</dt>
                     <dd class="font-semibold text-brand-900">
-                        от {{ number_format((float) $product->starting_price, 2, ',', ' ') }} лв.
+                        от {{ number_format((float) $product->starting_price, 2, ',', ' ') }} €
                     </dd>
                 </div>
             @endif

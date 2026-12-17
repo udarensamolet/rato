@@ -79,7 +79,14 @@ class ManageSettings extends Page
         'price_range',
         'google_place_id',
         'hours_note',
+        'free_delivery_threshold',
         'index_color_pages',
+        'alternate_names',
+        'legal_name',
+        'company_eik',
+        'vat_number',
+        'google_site_verification',
+        'bing_site_verification',
     ];
 
     /**
@@ -125,6 +132,31 @@ class ManageSettings extends Page
                         TextInput::make('tagline')
                             ->label('Кратко описание (слоган)')
                             ->maxLength(200),
+
+                        TextInput::make('alternate_names')
+                            ->label('Други изписвания на името')
+                            ->maxLength(200)
+                            ->helperText('Разделени със запетая, напр. „RATO, ЕТ РАТО“. Казват на Google и на AI асистентите, че това е същият магазин — например името на латиница или както е записано в Google Карти.')
+                            ->columnSpanFull(),
+                    ]),
+
+                Section::make('Фирмени данни')
+                    ->description('Показват се във футъра и в данните за търсачките. Попълнете ги точно както са в Търговския регистър; празните полета не се показват.')
+                    ->columns(3)
+                    ->schema([
+                        TextInput::make('legal_name')
+                            ->label('Фирма')
+                            ->maxLength(160)
+                            ->placeholder('напр. ЕТ РАТО'),
+
+                        TextInput::make('company_eik')
+                            ->label('ЕИК / БУЛСТАТ')
+                            ->maxLength(20),
+
+                        TextInput::make('vat_number')
+                            ->label('ДДС номер')
+                            ->maxLength(20)
+                            ->placeholder('BG…'),
                     ]),
 
                 Section::make('Контакти')
@@ -255,6 +287,18 @@ class ManageSettings extends Page
                             ->columnSpanFull(),
                     ]),
 
+                Section::make('Доставка')
+                    ->description('Показва се във футъра, на „Контакти“ и на „Поръчай“, и се подава на търсачките и на AI асистентите. Оставете празно, ако сайтът не трябва да обещава доставка.')
+                    ->schema([
+                        TextInput::make('free_delivery_threshold')
+                            ->label('Безплатна доставка при поръчка над')
+                            ->numeric()
+                            ->minValue(0)
+                            ->step('0.01')
+                            ->suffix('€')
+                            ->helperText('Сумата в евро. Празно или 0 премахва текста за доставка от целия сайт.'),
+                    ]),
+
                 Section::make('Често задавани въпроси')
                     ->description('Показват се на „Поръчай“ и „Контакти“ и се подават на търсачките и на AI асистентите. Пишете кратки, самостоятелни отговори — те се цитират без контекста на страницата.')
                     ->schema([
@@ -279,7 +323,7 @@ class ManageSettings extends Page
                     ]),
 
                 Section::make('Социални мрежи')
-                    ->description('Показват се във футъра и на страница „Контакти“. Бутоните за поръчка се управляват от „Канали за поръчка“.')
+                    ->description('Показват се във футъра и на страница „Контакти“. Бутоните за поръчка се управляват от „Начини за поръчка“.')
                     ->columns(2)
                     ->schema([
                         TextInput::make('instagram_url')->label('Instagram')->url()->maxLength(2048),
@@ -291,7 +335,7 @@ class ManageSettings extends Page
                     ]),
 
                 Section::make('Съобщение за поръчка')
-                    ->description('Текстът по подразбиране, който клиентът копира или изпраща от страница „Поръчай“.')
+                    ->description('Попълва се автоматично в чата при WhatsApp и в имейла при „Имейл“. Останалите приложения не позволяват готов текст, затова там клиентът пише сам.')
                     ->schema([
                         Textarea::make('default_order_message')
                             ->label('Съобщение по подразбиране')
@@ -313,9 +357,19 @@ class ManageSettings extends Page
                             ->maxLength(180)
                             ->helperText('До ~160 знака се показват в Google.'),
 
+                        TextInput::make('google_site_verification')
+                            ->label('Google Search Console — код за потвърждение')
+                            ->maxLength(300)
+                            ->helperText('Search Console → Добавяне на собственост → HTML маркер. Може да поставите целия <meta> таг — сайтът взима само кода.'),
+
+                        TextInput::make('bing_site_verification')
+                            ->label('Bing Webmaster Tools — код за потвърждение')
+                            ->maxLength(300)
+                            ->helperText('Bing Webmaster Tools → HTML Meta Tag. Индексът на Bing захранва и ChatGPT search и Copilot.'),
+
                         Toggle::make('index_color_pages')
                             ->label('Индексирай отделните страници на цветовете в Google')
-                            ->helperText('Изключено по подразбиране. Над 1300 сходни страници с данни от каталога на Vitex могат да навредят на класирането на малък сайт. Включете само ако Search Console покаже реално търсене по кодове.'),
+                            ->helperText('Изключено по подразбиране. Над 2000 сходни страници с данни от каталозите на Vitex могат да навредят на класирането на малък сайт. Включете само ако Search Console покаже реално търсене по кодове.'),
                     ]),
             ]);
     }

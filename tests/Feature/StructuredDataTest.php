@@ -61,7 +61,7 @@ class StructuredDataTest extends TestCase
     private function completeProfile(): void
     {
         foreach ([
-            'site_name' => 'PATO',
+            'site_name' => 'РАТО',
             'phone' => '+359 88 123 4567',
             'email' => 'info@pato.bg',
             'street_address' => 'ул. Иван Вазов 15',
@@ -133,7 +133,7 @@ class StructuredDataTest extends TestCase
         $business = $this->ofType($this->schemas('/contact'), 'HardwareStore');
 
         $this->assertNotNull($business);
-        $this->assertSame('PATO', $business['name']);
+        $this->assertSame('РАТО', $business['name']);
         $this->assertSame('+359881234567', $business['telephone']);
         $this->assertSame('ул. Иван Вазов 15', $business['address']['streetAddress']);
         $this->assertSame('Пловдив', $business['address']['addressLocality']);
@@ -141,6 +141,35 @@ class StructuredDataTest extends TestCase
         $this->assertSame('BG', $business['address']['addressCountry']);
         $this->assertSame(42.142, $business['geo']['latitude']);
         $this->assertSame(24.7453, $business['geo']['longitude']);
+    }
+
+    #[Test]
+    public function a_national_phone_number_is_published_in_international_form(): void
+    {
+        $this->completeProfile();
+
+        // "0894 717 313" is what the shop prints and what a customer reads
+        // out, but it does not dial from abroad and matches a Google Business
+        // Profile less reliably than the E.164 form.
+        Setting::put('phone', '0894 717 313');
+
+        $this->assertSame('+359894717313', business()->phoneForLinks());
+        $this->assertSame('0894 717 313', business()->phone(), 'The displayed number must stay national.');
+
+        $business = $this->ofType($this->schemas('/contact'), 'HardwareStore');
+        $this->assertSame('+359894717313', $business['telephone']);
+
+        $this->get('/contact')->assertOk()->assertSee('tel:+359894717313', escape: false);
+    }
+
+    #[Test]
+    public function an_already_international_number_is_left_alone(): void
+    {
+        $this->completeProfile();
+
+        Setting::put('phone', '+359 2 123 4567');
+
+        $this->assertSame('+35921234567', business()->phoneForLinks());
     }
 
     #[Test]
@@ -267,7 +296,7 @@ class StructuredDataTest extends TestCase
     public function admin_text_cannot_break_out_of_the_script_block(): void
     {
         $this->completeProfile();
-        Setting::put('site_name', 'PATO</script><script>alert(1)</script>');
+        Setting::put('site_name', 'РАТО</script><script>alert(1)</script>');
 
         $content = $this->get('/')->assertOk()->getContent();
 

@@ -20,11 +20,11 @@ class SocialLinkResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedChatBubbleLeftRight;
 
-    protected static ?string $navigationLabel = 'Канали за поръчка';
+    protected static ?string $navigationLabel = 'Начини за поръчка';
 
-    protected static ?string $modelLabel = 'канал за поръчка';
+    protected static ?string $modelLabel = 'начин за поръчка';
 
-    protected static ?string $pluralModelLabel = 'канали за поръчка';
+    protected static ?string $pluralModelLabel = 'начини за поръчка';
 
     protected static ?string $recordTitleAttribute = 'label';
 

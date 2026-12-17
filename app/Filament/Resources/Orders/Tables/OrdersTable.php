@@ -41,7 +41,7 @@ class OrdersTable
                     ->toggleable(),
 
                 TextColumn::make('source_platform')
-                    ->label('Канал')
+                    ->label('Платформа')
                     ->badge(),
 
                 TextColumn::make('status')
@@ -93,7 +93,7 @@ class OrdersTable
                     ->multiple(),
 
                 SelectFilter::make('source_platform')
-                    ->label('Канал')
+                    ->label('Платформа')
                     ->options(SourcePlatform::class)
                     ->multiple(),
 

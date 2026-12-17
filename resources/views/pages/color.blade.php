@@ -1,18 +1,27 @@
 @php
+    use App\Enums\ColorCollection;
+
     $isVitex = $color->isImported();
-    $copyText = $isVitex ? 'Vitex '.$color->code.' — '.$color->name : $color->name;
+    $copyText = $color->displayLabel();
     $availability = $color->availability_status;
+
+    // Back to the palette this shade belongs to, not always the Global deck.
+    $catalogueUrl = $color->collection === ColorCollection::VitexColorfull
+        ? route('colors', ['palette' => ColorCollection::VitexColorfull->value])
+        : route('colors');
 @endphp
 
 <x-layouts.public
-    :title="$isVitex ? $color->name.' · код '.$color->code : $color->name"
-    :description="'Нюанс '.$color->name.($isVitex ? ' (код '.$color->code.')' : '').' — тонира се на място в PATO. Изпратете ни кода и количеството.'"
+    {{-- An unnamed shade IS its code, so repeating it would read "900-10 Y · код 900-10 Y". --}}
+    :title="$color->hasOwnName() ? $color->name.' · код '.$color->code : $color->name"
+    :description="'Нюанс '.$color->name.($color->hasOwnName() ? ' (код '.$color->code.')' : '').' — тонира се на място в РАТО. Изпратете ни кода и количеството.'"
     :robots="$robots ?? null"
+    page-type="ItemPage"
     :schemas="$schemas ?? []">
 
     <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6">
         <nav aria-label="Пътека" class="text-sm text-brand-900/60">
-            <a href="{{ route('colors') }}" class="hover:underline">Цветове</a>
+            <a href="{{ $catalogueUrl }}" class="hover:underline">Цветове</a>
             <span aria-hidden="true"> / </span>
             @if ($isVitex && $color->family)
                 <a href="{{ route('colors', ['family' => $color->family->value]) }}" class="hover:underline">
@@ -41,12 +50,13 @@
             {{-- Details --}}
             <div>
                 @if ($isVitex)
-                    <p class="text-sm font-semibold uppercase tracking-wide text-brand-700">Vitex Global Collection</p>
+                    <p class="text-sm font-semibold uppercase tracking-wide text-brand-700">{{ $color->collection->label() }}</p>
                 @endif
 
                 <h1 class="mt-2 text-3xl font-bold tracking-tight text-brand-900 sm:text-4xl">{{ $color->name }}</h1>
 
-                @if ($isVitex)
+                {{-- An unnamed Colorfull shade already shows its code as the heading. --}}
+                @if ($isVitex && $color->hasOwnName())
                     <p class="mt-2 font-mono text-2xl text-brand-900/70">код {{ $color->code }}</p>
                 @endif
 
@@ -67,10 +77,11 @@
                 <x-ui.copy-block :text="$copyText" class="mt-6" />
 
                 <div class="mt-6 flex flex-wrap gap-3">
-                    <x-ui.button :href="route('order', $isVitex ? ['color' => $color->code] : [])" variant="accent">
+                    {{-- ?shade= carries the slug, so it works for every palette. --}}
+                    <x-ui.button :href="route('order', ['shade' => $color->slug])" variant="accent">
                         Поръчай този нюанс
                     </x-ui.button>
-                    <x-ui.button :href="route('colors')" variant="outline">Обратно към каталога</x-ui.button>
+                    <x-ui.button :href="$catalogueUrl" variant="outline">Обратно към каталога</x-ui.button>
                 </div>
 
                 <dl class="mt-8 grid grid-cols-2 gap-x-6 gap-y-4 border-t border-brand-100 pt-6 text-sm">

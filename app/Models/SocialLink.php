@@ -12,7 +12,7 @@ use Illuminate\Support\Str;
  * One outbound ordering channel shown on /order.
  *
  * These records are read-only from the public site — visitors are sent to the
- * configured URL, nothing is ever submitted back to PATO through the website.
+ * configured URL, nothing is ever submitted back to RATO through the website.
  */
 class SocialLink extends Model
 {

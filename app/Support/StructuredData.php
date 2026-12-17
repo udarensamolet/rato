@@ -2,6 +2,7 @@
 
 namespace App\Support;
 
+use App\Enums\TintPalette;
 use App\Models\Color;
 use App\Models\Product;
 use Illuminate\Support\Collection;
@@ -14,7 +15,7 @@ use Illuminate\Support\Collection;
  *  1. Nothing is invented. Every value comes from the settings table, and a
  *     block is omitted entirely rather than filled with a placeholder — an
  *     inaccurate address or phone number actively damages local ranking.
- *  2. No purchasable Offer. PATO takes no orders and no payments, so emitting
+ *  2. No purchasable Offer. RATO takes no orders and no payments, so emitting
  *     price-bearing Offer/Product markup would advertise a transaction that
  *     cannot happen. Products are described, never priced, in schema.
  */
@@ -45,6 +46,10 @@ class StructuredData
             '@type' => 'HardwareStore',
             '@id' => $this->businessId(),
             'name' => $this->business->name(),
+            'alternateName' => $this->business->alternateNames() ?: null,
+            'legalName' => $this->business->legalName(),
+            'taxID' => $this->business->companyId(),
+            'vatID' => $this->business->vatNumber(),
             'description' => $this->business->description(),
             'url' => url('/'),
             'telephone' => $this->business->phoneForLinks(),
@@ -52,7 +57,8 @@ class StructuredData
             'image' => Brand::url(Brand::SOCIAL) ?? Brand::url(Brand::FULL),
             'logo' => Brand::url(Brand::FULL) ?? Brand::url(Brand::MARK),
             'priceRange' => $this->business->priceRange(),
-            'currenciesAccepted' => 'BGN',
+            // Bulgaria replaced the lev with the euro on 2026-01-01.
+            'currenciesAccepted' => BusinessProfile::CURRENCY,
             'hasMap' => $this->business->googleBusinessUrl(),
             'address' => $this->postalAddress(),
             'geo' => $this->geo(),
@@ -132,7 +138,7 @@ class StructuredData
 
     /**
      * The tinting service — the actual differentiator, and the thing an answer
-     * engine should be able to state about PATO. Described, not priced.
+     * engine should be able to state about RATO. Described, not priced.
      *
      * @return array<string, mixed>
      */
@@ -143,8 +149,9 @@ class StructuredData
             'itemOffered' => array_filter([
                 '@type' => 'Service',
                 'name' => 'Тониране на бои на място',
-                'description' => 'Тониране на интериорни и фасадни бои по каталога Vitex Global '
-                    .'Collection в магазина, обикновено до 15 минути.',
+                'description' => 'Тониране на интериорни и фасадни бои по палитрите '
+                    .collect(TintPalette::cases())->map->label()->implode(' и ')
+                    .' в магазина, обикновено до 15 минути.',
                 'serviceType' => 'Тониране на бои',
                 'provider' => ['@id' => $this->businessId()],
                 'areaServed' => $this->areaServed(),
@@ -165,6 +172,8 @@ class StructuredData
             '@type' => 'WebSite',
             '@id' => url('/').'#website',
             'name' => $this->business->name(),
+            // Google reads site names from here, alternates included.
+            'alternateName' => $this->business->alternateNames() ?: null,
             'url' => url('/'),
             'inLanguage' => 'bg-BG',
             // Only reference the business graph when it is actually emitted,
@@ -180,6 +189,35 @@ class StructuredData
                 ],
                 'query-input' => 'required name=search_term_string',
             ],
+        ], fn ($value) => $value !== null);
+    }
+
+    /** schema.org page types a public page may declare through the layout. */
+    public const PAGE_TYPES = ['WebPage', 'CollectionPage', 'ContactPage', 'ItemPage', 'AboutPage', 'FAQPage'];
+
+    /**
+     * The page itself, typed by purpose and tied into the graph: part of the
+     * website, about the business.
+     *
+     * An answer engine that lands on a single page can then place it without
+     * crawling the rest — "the contact page of that shop in София". An unknown
+     * type degrades to plain WebPage rather than emitting an invalid one.
+     *
+     * @return array<string, mixed>
+     */
+    public function webPage(string $type, string $url, string $name, ?string $description = null): array
+    {
+        return array_filter([
+            '@context' => 'https://schema.org',
+            '@type' => in_array($type, self::PAGE_TYPES, true) ? $type : 'WebPage',
+            '@id' => $url.'#webpage',
+            'url' => $url,
+            'name' => $name,
+            'description' => filled($description) ? $description : null,
+            'inLanguage' => 'bg-BG',
+            'isPartOf' => ['@id' => url('/').'#website'],
+            // Same guard as website(): never point at a graph that is not emitted.
+            'about' => $this->business->isComplete() ? ['@id' => $this->businessId()] : null,
         ], fn ($value) => $value !== null);
     }
 
@@ -259,6 +297,9 @@ class StructuredData
                     'position' => $i + 1,
                     'name' => $product->name,
                     'description' => $product->description,
+                    // Each card carries its slug as an anchor, so an answer
+                    // engine can cite the product rather than the whole page.
+                    'url' => route('offers').'#'.$product->slug,
                 ], fn ($value) => $value !== null))
                 ->all(),
         ];

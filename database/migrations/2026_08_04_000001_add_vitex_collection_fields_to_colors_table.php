@@ -8,7 +8,7 @@ return new class extends Migration
 {
     /**
      * Adds the fields needed to hold an imported manufacturer fan deck
-     * (currently the Vitex Global Collection) alongside PATO's own shades.
+     * (currently the Vitex Global Collection) alongside RATO's own shades.
      *
      * No ->after() anywhere: that modifier is MySQL-only and the test suite
      * runs on SQLite.
@@ -20,7 +20,7 @@ return new class extends Migration
             // with no backfill, and keeps Color::create() in tests on the house side.
             $table->string('collection', 20)->default('pato');
 
-            // Manufacturer code, zero-padded 4 wide ('0139'). Null for PATO shades.
+            // Manufacturer code, zero-padded 4 wide ('0139'). Null for RATO shades.
             $table->string('code', 8)->nullable();
 
             $table->string('family', 20)->nullable();   // english slug, e.g. 'green'
@@ -42,7 +42,7 @@ return new class extends Migration
             // sha256 of the normalised source record; lets a re-import skip unchanged rows.
             $table->string('source_hash', 64)->nullable();
 
-            // NULL codes are distinct on both MySQL and SQLite, so PATO rows coexist.
+            // NULL codes are distinct on both MySQL and SQLite, so RATO rows coexist.
             $table->unique(['collection', 'code'], 'colors_collection_code_unique');
 
             // Public grid: active + collection + optional family, ordered by sort_order.

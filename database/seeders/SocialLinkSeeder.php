@@ -10,7 +10,7 @@ use Illuminate\Database\Seeder;
  * Ordering channels shown on /order.
  *
  * URLs are placeholders — replace them in the admin panel with the real
- * PATO accounts before launch.
+ * RATO accounts before launch.
  */
 class SocialLinkSeeder extends Seeder
 {
@@ -76,7 +76,7 @@ class SocialLinkSeeder extends Seeder
             // Kept inactive on purpose: proves /order filters correctly.
             [
                 'platform' => SourcePlatform::Telegram,
-                'label' => 'Стар Telegram канал',
+                'label' => 'Стар Telegram профил',
                 'url' => 'https://t.me/pato-old',
                 'icon' => 'telegram',
                 'sort_order' => 900,

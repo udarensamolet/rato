@@ -1,10 +1,10 @@
 # Brand assets
 
-Put the PATO logo files here, with these exact names:
+Put the RATO logo files here, with these exact names:
 
 | File | Which logo | Used for |
 | --- | --- | --- |
-| `logo.svg` | **with** the PATO wordmark | site header, footer |
+| `logo.svg` | **with** the RATO wordmark | site header, footer |
 | `logo-mark.svg` | **without** text (symbol only) | favicon, narrow screens, social preview |
 
 These are served straight from `public/`, so they are version-controlled and cached for a year by

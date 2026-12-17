@@ -1,6 +1,6 @@
-# PATO
+# RATO
 
-Catalogue and social-ordering website for **PATO** — a Bulgarian building-materials store whose
+Catalogue and social-ordering website for **RATO** — a Bulgarian building-materials store whose
 core service is **tinting paint on site**.
 
 The public site presents the brand, shows the tintable colour range and the product lines, and
@@ -21,10 +21,10 @@ Orders are created **manually in `/admin`** after the customer makes contact.
 
 ### Ownership
 
-The website, domain, brand assets and analytics properties belong to PATO. A separate Bulgarian
-ЕООД may run marketing later — give that agency *user-level access* to PATO's own Google/Meta
+The website, domain, brand assets and analytics properties belong to RATO. A separate Bulgarian
+ЕООД may run marketing later — give that agency *user-level access* to RATO's own Google/Meta
 properties rather than transferring ownership. Nothing in this codebase references or credits the
-ЕООД, and the footer names PATO only.
+ЕООД, and the footer names RATO only.
 
 ## Stack
 
@@ -87,7 +87,7 @@ CREATE DATABASE rato CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 `.env` essentials:
 
 ```
-APP_NAME=PATO
+APP_NAME=RATO
 APP_LOCALE=bg
 DB_CONNECTION=mysql
 DB_DATABASE=rato
@@ -117,14 +117,14 @@ The seeder creates one admin account:
 | --- | --- |
 | `admin@pato.bg` | `password` |
 
-**Change this before any deployment.** Access is gated by the `is_admin` column on `users` via
+**For local development only.** The seeder refuses to run in production and never touches an existing account. Access is gated by the `is_admin` column on `users` via
 `User::canAccessPanel()`, so a user row alone is not enough to reach `/admin`.
 
 Create another admin manually:
 
 ```bash
 php artisan tinker
->>> \App\Models\User::create(['name' => 'Име', 'email' => 'admin2@pato.bg', 'password' => \Hash::make('...'), 'is_admin' => true]);
+>>> \App\Models\User::create(['name' => 'Име', 'email' => 'admin@rato.bg', 'password' => \Hash::make('...'), 'is_admin' => true]);
 ```
 
 ### Everyday commands
@@ -138,27 +138,40 @@ npm run dev                 # Vite dev server with HMR
 
 ## The colour catalogue
 
-`/colors` shows two things:
+`/colors` shows **one palette at a time**, chosen with a switch at the top:
 
-1. **Нашите нюанси** — PATO's own curated shades, hand-maintained in the admin.
-2. **Vitex Global Collection** — the full 1,320-shade fan deck, searchable by code or name and
+1. **Vitex Global Collection** — 1,320 shades, the default. Searchable by code or name and
    filterable by family, warmth, brightness and "dusty". 96 swatches per page.
+2. **Vitex Colorfull Collection** — 696 shades at `?palette=vitex_colorfull`. Vitex publishes no
+   family or warmth for this deck, so it filters by series instead: CL, NC, KP, Номерирани and
+   "По код" (the 522 NCS-style codes with no name, e.g. `900-10 Y`).
+
+RATO's own curated shades are **not listed** on either palette — that block was removed in
+September 2026 because customers read it as the whole range. The twelve shades keep working detail
+pages; nothing links to them.
 
 Each shade has its own page (`/colors/vitex-0741-turning-leaf`) with a big swatch, the code in
 monospace, a **copy button** that yields `Vitex 0741 — Turning Leaf`, the manufacturer's suggested
-companion shades, and a CTA through to `/order?color=0741`.
+companion shades, and a CTA through to `/order?shade=vitex-0741-turning-leaf`.
 
-### Importing the fan deck
+### Importing the fan decks
 
-The data lives in a committed fixture, `database/data/vitex-global-collection.json` — production
-never calls out to Vitex. See [database/data/README.md](database/data/README.md) for provenance and
-the re-extraction procedure.
+Both decks live in committed fixtures — `vitex-global-collection.json` and
+`vitex-colorfull-collection.json` — so production never calls out to Vitex. See
+[database/data/README.md](database/data/README.md) for provenance and the re-extraction procedures.
 
 ```bash
 php artisan colors:import-vitex --dry-run    # report only, writes nothing
 php artisan colors:import-vitex --inactive   # import switched off, for review first
 php artisan colors:import-vitex              # import live
 php artisan colors:import-vitex --prune      # deactivate shades absent from the file
+```
+
+The Colorfull deck has the same four switches:
+
+```bash
+php artisan colors:import-colorfull --dry-run
+php artisan colors:import-colorfull
 ```
 
 **The import is idempotent and safe to re-run.** It rewrites only manufacturer-owned fields
@@ -169,8 +182,8 @@ A re-run against an unchanged file writes zero rows.
 `--prune` only ever deactivates; it never deletes, because `orders.color_id` is `nullOnDelete` and
 deleting would silently blank the colour on historical orders.
 
-The deck is currently imported **inactive**. To publish it: `/admin` → **Цветове** → set the
-**Колекция** filter to *Vitex Global Collection* → select all → **Активирай**.
+Both decks are seeded **inactive**. To publish one: `/admin` → **Цветове** → set the **Колекция**
+filter to that collection → select all → **Активирай**.
 
 > On shared hosting, run the first (cold) import over SSH, not from the admin panel — writing
 > 1,320 rows inside a web request can hit the host's execution limit. Warm re-runs are trivial.
@@ -182,19 +195,22 @@ Grouped in the sidebar as **Работа** and **Съдържание**:
 - **Поръчки** — manual orders. Status tabs, badge counts, filters (status, channel, deadline
   range, created-at range), search by order number / customer name / contact, newest first.
   Dashboard widget shows total / new / in production / ready.
-- **Цветове** — both collections. Opens filtered to PATO's own shades, so the everyday workflow is
+- **Цветове** — both collections. Opens filtered to RATO's own shades, so the everyday workflow is
   unchanged; switch the **Колекция** filter to reach the Vitex deck. Bulk actions activate, hide
   or set availability on a selection. Imported rows show their Vitex data read-only — the fields
   the importer owns are disabled, and the four it doesn't are editable.
-- **Продукти / Оферти** — product lines with starting price, turnaround, image upload.
-- **Канали за поръчка** — the buttons that appear on `/order`.
+- **Продукти / Оферти** — product lines with starting price, turnaround, image upload. Each is filed
+  **За интериор**, **За екстериор** or both, and lists the palettes it can be tinted in (none for
+  primers). `/offers` renders one section per category; a product in neither shows under
+  "Други продукти" instead of disappearing.
+- **Начини за поръчка** — the buttons that appear on `/order`.
 - **Настройки** — public contact details, working hours, social URLs, default order message, SEO.
 
 Slugs auto-fill from the name on create but stay editable. Images upload to the `public` disk.
 
 ### Order numbers
 
-Generated on create as `PATO-{year}-{000001}`; the year is dynamic and the sequence restarts each
+Generated on create as `RATO-{year}-{000001}`; the year is dynamic and the sequence restarts each
 year. Held in `orders.order_number` (unique) so a **future v2** could add a public order-status
 lookup. That route does not exist yet and nothing public links to it.
 
@@ -203,7 +219,7 @@ lookup. That route does not exist yet and nothing public links to it.
 The default template lives in settings and is editable:
 
 ```
-Здравейте PATO, искам да направя поръчка.
+Здравейте RATO, искам да направя поръчка.
 Цвят:
 Количество:
 Град за доставка:
@@ -211,15 +227,19 @@ The default template lives in settings and is editable:
 ```
 
 Only **WhatsApp** (`wa.me/?text=`) and **email** (`mailto:?body=`) prefill this reliably, so only
-those links carry it. Instagram, Facebook, Telegram and Viber drop or mangle message text, so the
-page shows the template with a copy button instead of forcing a broken link. See
-`SourcePlatform::supportsPrefilledMessage()`.
+those links carry it — see `SourcePlatform::supportsPrefilledMessage()`. Instagram, Facebook,
+Telegram and Viber drop or mangle message text, so they simply open empty.
+
+`/order` used to print the template with a copy button for those channels. That was removed in
+September 2026 — customers did not copy it — and the page now just tells them what to include. The
+template itself is still live: it is what the two prefilled links carry, and a `?shade=` link from
+a colour page fills its "Цвят:" line.
 
 ## SEO and Google Maps
 
 ### Fill this in first
 
-Structured data is what tells Google Maps who and where PATO is — but **it is deliberately silent
+Structured data is what tells Google Maps who and where RATO is — but **it is deliberately silent
 until you enter real details**, because a wrong address hurts local ranking more than no address.
 
 Go to **/admin → Настройки → Адрес** and complete:
@@ -228,8 +248,17 @@ Go to **/admin → Настройки → Адрес** and complete:
 | --- | --- |
 | Улица и номер, Град, Пощенски код, Област | Exactly as written on your Google Business Profile |
 | Географска ширина / дължина | Google Maps → right-click your shop → click the coordinates to copy |
-| Обслужван район | e.g. "Пловдив и областта" |
-| Ценови диапазон | Short, e.g. "10–120 лв." Shown only to search engines |
+| Обслужван район | e.g. "София и областта" |
+| Ценови диапазон | Short, e.g. "10–120 €". Shown only to search engines |
+
+Then, in the same page:
+
+| Field | Why it matters |
+| --- | --- |
+| Други изписвания на името | Seeded `РАТО, RATO`. The sign is Cyrillic, so this is what customers search for; it reaches Google as `alternateName` |
+| Фирма / ЕИК / ДДС номер | Trader identity in the footer and the schema. Empty fields print nothing |
+| Google / Bing код за потвърждение | Paste the token or the whole `<meta>` tag. Bing's index is what ChatGPT search and Copilot read |
+| Instagram / Facebook / TikTok | **Seeded empty on purpose.** Only real RATO accounts belong here — a wrong profile in `sameAs` tells Google the wrong business is you |
 
 Then check **Работно време** and **Често задавани въпроси** in the same page. Once the address and
 phone are set, a `HardwareStore` entry appears in every page's source.
@@ -245,18 +274,29 @@ phone are set, a `HardwareStore` entry appears in every page's source.
 - **`/sitemap.xml`** — the five public pages; submit it in Search Console.
 - **`/robots.txt`** — permissive, points at the sitemap, keeps crawlers out of `/admin`.
 - **`/llms.txt`** — a plain-text brief for AI assistants (ChatGPT, Perplexity, Google AI Overviews)
-  stating what PATO does, where it is, and crucially **that the site takes no online orders**.
-- **`FAQPage` schema** from the questions in Настройки, rendered on `/order` and `/contact`.
-- **Breadcrumbs, `WebSite` + site search, Open Graph and a 1200×630 social card.**
+  stating what RATO does, where it is, and crucially **that the site takes no online orders**.
+- **`FAQPage` schema** from the questions in Настройки. The questions show on both `/order` and
+  `/contact`, but only `/order` marks them up — duplicate FAQ markup is what Google asks sites
+  not to publish.
+- **A typed entity for every page** — `CollectionPage` for `/colors` and `/offers`, `ContactPage`
+  for `/contact`, `ItemPage` for a shade — each `isPartOf` the site and `about` the business, so
+  an answer engine can place a single page without crawling the rest.
+- **Breadcrumbs on every inner page, `WebSite` + site search, Open Graph and a 1200×630 social card.**
+- **Titles and descriptions that name the city**, composed from Настройки: `/contact` carries the
+  full street address. Fill in the address and every title updates with it.
+- **`index,follow,max-image-preview:large`** by default, so results can show the large card;
+  filtered catalogue URLs and shade pages override it with `noindex,follow`.
+- **A Bulgarian 404** that links back into the site instead of Laravel's English default, plus a
+  standalone 5xx page that renders even when the database is the thing that broke.
 
 Opening hours have one source: the structured week in Настройки drives the footer, the contact page,
 the schema and `/llms.txt` together, so they cannot disagree.
 
 ### Colour pages are not indexed
 
-The 1,320 Vitex shade pages are `noindex, follow` by default. They republish a manufacturer's
-catalogue, and 1,320 near-duplicate pages on a new site dilute the five pages that actually win
-local customers. They stay fully usable and still preview correctly when shared on Viber.
+The 2,016 Vitex shade pages — 1,320 Global plus 696 Colorfull — are `noindex, follow` by default.
+They republish a manufacturer's catalogue, and that many near-duplicate pages on a new site dilute
+the five pages that actually win local customers. They stay fully usable and still preview correctly when shared on Viber.
 
 To change your mind: **Настройки → SEO → "Индексирай отделните страници на цветовете"**. The sitemap
 follows the same switch. Worth revisiting only if Search Console shows real demand for colour codes.
@@ -269,9 +309,16 @@ follows the same switch. Worth revisiting only if Search Console shows real dema
 3. Make the name, address and phone identical on the profile and in Настройки.
 4. Add real photos to the profile and link it both ways (the Maps URL in Настройки feeds `hasMap`
    and `sameAs`).
-5. Submit `/sitemap.xml` in Google Search Console.
+5. Submit `/sitemap.xml` in **Google Search Console** and in **Bing Webmaster Tools** — Bing is the
+   index behind ChatGPT search and Copilot, so skipping it costs answer-engine visibility. Paste
+   both verification codes into Настройки → SEO first.
 6. Validate the home page and `/contact` at <https://validator.schema.org/> and Google's Rich
    Results Test.
+7. Enter the real email and social profiles in Настройки. They ship empty, so until then the site
+   publishes no `sameAs` identity at all — which is correct, but it also wins nothing.
+8. Check that the host or CDN is not blocking AI crawlers. `robots.txt` welcomes them, but
+   Cloudflare's "Block AI bots" switch and some hosting firewalls override it and answer engines
+   then never see the site.
 
 Proximity and reviews dominate Maps ranking, and neither comes from the code — the site's job is to
 be consistent, fast and unambiguous, which it now is.
@@ -283,7 +330,7 @@ No tracking IDs are hardcoded anywhere. Add GA4 / GTM / Meta / TikTok snippets t
 - [resources/views/partials/analytics-head.blade.php](resources/views/partials/analytics-head.blade.php)
 - [resources/views/partials/analytics-body.blade.php](resources/views/partials/analytics-body.blade.php)
 
-Prefer a single GTM container owned by PATO, so the agency never needs code access.
+Prefer a single GTM container owned by RATO, so the agency never needs code access.
 
 ## Tests
 
@@ -303,10 +350,11 @@ otherwise **silent**:
 - `VitexCatalogTest::the_catalogue_page_stays_small_and_paginates` — asserts `/colors` stays under
   150 KB with exactly one page of swatches. Drop the `->vitex()` scope or `->paginate()` and the
   page ships ~1.6 MB with no error anywhere.
-- `HomePageColorsTest::home_strip_never_shows_vitex_colors` — the home strip must stay Bulgarian.
-- `OrderColorPrefillTest` — asserts the **WhatsApp and mailto hrefs** carry the code, not just the
-  copy block. Those two channels build their URL from the model, so a view-only fix passes a naive
-  test and silently sends the generic message.
+- `VitexCatalogTest::the_catalogue_lists_the_imported_deck_only` — house shades are no longer
+  listed publicly, and an unscoped query would put them back.
+- `OrderColorPrefillTest` — asserts the **WhatsApp and mailto hrefs** carry the code. Those two
+  channels build their URL from the model, so a view-only fix passes a naive test and silently
+  sends the generic message.
 - `VitexColorImportTest::admin_edits_survive_a_reimport` and `..._duplicate_slug_aborts...` — the
   latter matters because MySQL's `upsert` matches on *any* unique key (including `slug`) while
   SQLite raises a violation, so the same bad fixture fails differently in tests and production.
@@ -333,18 +381,29 @@ Not done yet — notes for when you get there.
    composer install --no-dev --optimize-autoloader
    php artisan filament:assets                  # only needed if you skipped composer
    php artisan migrate --force
-   php artisan colors:import-vitex --inactive   # cold run over SSH, not the web
+   php artisan db:seed --class=SettingsSeeder --force
+   php artisan db:seed --class=ProductSeeder --force
+   php artisan colors:import-vitex              # both over SSH, not the web
+   php artisan colors:import-colorfull
    php artisan storage:link
    php artisan config:cache
    php artisan route:cache
    php artisan view:cache
    ```
+   **Never run a plain `db:seed` or `migrate --seed` in production.** It also runs `AdminUserSeeder`
+   (skipped in production), `OrderSeeder` (eight fake orders) and
+   `SocialLinkSeeder` (placeholder order buttons). Create the real admin with the `tinker` command
+   under "Admin login", and enter the real channels in **Начини за поръчка**. If you import a dump of
+   the local database instead, delete the sample orders and change that password first.
+
    Filament's admin CSS/JS live in `public/css/filament` and `public/js/filament` and are **not in
    git** — they are regenerated by `composer install` (via `filament:upgrade`). If you deploy by
    uploading files rather than running composer, run `php artisan filament:assets` or the admin
    panel will render unstyled.
    Re-run the three `:cache` commands after every deploy or `.env` change.
 6. **Production `.env`**: `APP_ENV=production`, `APP_DEBUG=false`, real `APP_URL`, fresh `APP_KEY`.
+   Then force **HTTPS and one hostname** (with or without `www`) in cPanel: canonicals and the
+   sitemap follow the host the visitor typed, so an unredirected second host is a duplicate site.
 7. **No queue worker needed** — `QUEUE_CONNECTION=sync` keeps everything inline.
 8. **Permissions**: `storage/` and `bootstrap/cache/` must be writable.
 9. If `storage:link` is blocked by the host, create the symlink manually in cPanel's File Manager
@@ -371,9 +430,15 @@ database/seeders/           demo data in Bulgarian
 
 ## Placeholder content
 
-Everything seeded is **placeholder** — phone numbers, social URLs, address and product prices are
-made up. Replace them in **Настройки** and the content resources before launch.
+Some seeded data is **real** and some is **placeholder**.
 
-The **Vitex colour data is real**, extracted from Vitex's own public colour tool. PATO reproduces
+- **Real:** the phone, the address, the opening hours, the free-delivery threshold, and the product
+  range — the eleven Vitex paints and primers, filed as the shop sells them. Product descriptions
+  and tinting follow Vitex's Bulgarian product pages, which is why only the six paints are
+  tintable. Reseeding switches the old sample products off; it never deletes them.
+- **Placeholder:** the email, the social profile URLs and the Google Maps link. Replace them in
+  **Настройки** before launch. Products have no prices yet.
+
+The **Vitex colour data is real**, extracted from Vitex's own public colour tool. RATO reproduces
 it as a Vitex tinting partner; confirm attribution wording with the distributor before launch.
 See [database/data/README.md](database/data/README.md).

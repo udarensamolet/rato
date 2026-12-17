@@ -9,17 +9,24 @@ use Illuminate\Support\Facades\Hash;
 /**
  * Local admin account for /admin.
  *
- * Change the password immediately on any deployed environment — these
- * credentials are documented in the README for local development only.
+ * For a fresh local install only. An existing account is left alone, so
+ * re-seeding can never reset a real password to the documented default, and
+ * production is refused outright.
  */
 class AdminUserSeeder extends Seeder
 {
     public function run(): void
     {
-        User::updateOrCreate(
+        if (app()->isProduction()) {
+            $this->command?->warn('Skipped: create the production admin by hand, see README.');
+
+            return;
+        }
+
+        User::firstOrCreate(
             ['email' => 'admin@pato.bg'],
             [
-                'name' => 'PATO администратор',
+                'name' => 'РАТО администратор',
                 'password' => Hash::make('password'),
                 'is_admin' => true,
             ]

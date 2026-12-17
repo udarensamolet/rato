@@ -29,13 +29,13 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
-            ->brandName('PATO')
+            ->brandName('РАТО')
             // Falls back to the brand name text until the files are added.
             ->brandLogo(fn () => Brand::url(Brand::FULL))
             ->brandLogoHeight('2rem')
             ->favicon(Brand::url(Brand::MARK))
             ->colors([
-                // PATO brand green; amber is used for accents/warnings.
+                // RATO brand green; amber is used for accents/warnings.
                 'primary' => Color::hex('#164A41'),
                 'warning' => Color::hex('#F1B24A'),
             ])

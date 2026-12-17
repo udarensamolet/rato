@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "pato/website",
     "type": "project",
-    "description": "PATO — catalog and social-ordering website for a Bulgarian building materials store with on-site paint tinting.",
+    "description": "RATO — catalog and social-ordering website for a Bulgarian building materials store with on-site paint tinting.",
     "keywords": ["laravel", "filament", "pato"],
     "license": "proprietary",
     "require": {
