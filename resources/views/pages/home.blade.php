@@ -48,13 +48,22 @@
                 @endif
             </div>
 
-            {{-- Decorative swatch stack, built from the brand palette. --}}
-            <div class="grid grid-cols-2 gap-3 sm:gap-4" aria-hidden="true">
-                <div class="aspect-square rounded-2xl bg-brand-900"></div>
-                <div class="aspect-square rounded-2xl bg-brand-700"></div>
-                <div class="aspect-square rounded-2xl bg-accent-500"></div>
-                <div class="aspect-square rounded-2xl bg-brand-300"></div>
-            </div>
+            {{--
+                The shop's own photo of the fan deck. Anchored left so the square
+                desktop crop keeps the whole deck. Eager and high priority: it is
+                the largest thing on the first screen. .htaccess caches images for
+                a year, so a new photo needs a new filename.
+            --}}
+            <img src="{{ asset('images/vitex-global-collection-vetrilo-1100.webp') }}"
+                 srcset="{{ asset('images/vitex-global-collection-vetrilo-700.webp') }} 700w,
+                         {{ asset('images/vitex-global-collection-vetrilo-1100.webp') }} 1100w,
+                         {{ asset('images/vitex-global-collection-vetrilo-1580.webp') }} 1580w"
+                 sizes="(min-width: 1024px) 710px, 100vw"
+                 width="1580"
+                 height="1200"
+                 fetchpriority="high"
+                 alt="Ветрило с нюансите на Vitex Global Collection, по което {{ $business->name() }} тонира бои на място"
+                 class="aspect-4/3 w-full rounded-2xl object-cover object-left shadow-md lg:aspect-square">
         </div>
     </section>
 
