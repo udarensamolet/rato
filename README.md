@@ -367,7 +367,28 @@ full deck.
 
 ## Deploying to SuperHosting (shared hosting)
 
-Not done yet — notes for when you get there.
+**Live since 2026-12-19 at <https://rato.bg>** (cPanel account `zlat8kpc`, shared plan СуперСтарт,
+no SSH). How it is actually laid out, because shared hosting fixes the main domain's web root to
+`public_html`:
+
+- `/home/zlat8kpc/rato/` holds the app (with `vendor/` and `.env`), outside the web root.
+- `/home/zlat8kpc/public_html/` holds the *contents* of `public/`. Its `index.php` loads
+  `../rato/` and calls `usePublicPath(__DIR__)`, and sets `PUBLIC_DISK_ROOT` so admin uploads land
+  in `public_html/storage` without a symlink.
+- **Line 1 of `public_html/.htaccess` selects PHP 8.3** (`AddHandler ... php83`, written by
+  SuperHosting's PHP Manager). Without it the account runs PHP 8.2 and every page is a 500.
+  Keep it whenever that file is replaced.
+- The same file forces `https://rato.bg` (no `www`). Certificates are AutoSSL, renewed by the host.
+- `/home/zlat8kpc/old-zlatnotopile/` is the previous WordPress site, kept as a backup. Ignore the
+  WordPress Manager's "documentroot" error about it, and never use its "Изтриване" button.
+- zlatnotopile.bg (Vercel) no longer uses this account's DNS: it moved to SuperHosting's free DNS
+  hosting before the main domain changed, so the switch could not take it offline.
+
+To ship a change: upload the changed files over FTP/File Manager into `rato/` (and `build/` into
+`public_html/` after `npm run build`), then clear `rato/bootstrap/cache/*.php` if routes or config
+changed. A full rebuild of the upload package is described below.
+
+The general notes that follow still apply.
 
 1. **Check PHP first.** Laravel 13 needs **PHP 8.3+**. Confirm the plan offers it and select it in
    cPanel before uploading.
